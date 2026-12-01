@@ -1,5 +1,6 @@
 /* Industry Template Catalog & Category Matcher
- * Easily adaptable: edit any template object below or override fields per lead in data/leads.json.
+ * Uses official Lucide icon names rendered via GEMRIDGE_ICONS (js/icons.js).
+ * Easily adaptable: edit any template below or override fields per lead in data/leads.json.
  */
 
 window.GEMRIDGE_CATALOG = (function () {
@@ -12,172 +13,20 @@ window.GEMRIDGE_CATALOG = (function () {
     return profile.city || (profile.market === "ratnagiri" ? "Ratnagiri" : "Your Area");
   }
 
-  // Bespoke inline architectural/industry illustrations rendered crisply offline & online
-  const ARTWORKS = {
-    barber_salon: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <defs>
-          <linearGradient id="bg-b" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#221b14"/><stop offset="100%" stop-color="#0f0c09"/>
-          </linearGradient>
-        </defs>
-        <rect width="440" height="275" fill="url(#bg-b)"/>
-        <rect x="18" y="18" width="404" height="239" rx="12" fill="none" stroke="#c59344" stroke-opacity="0.38"/>
-        <circle cx="330" cy="110" r="66" fill="#c59344" fill-opacity="0.12" stroke="#c59344" stroke-opacity="0.45"/>
-        <path d="M300 72 L360 148 M360 72 L300 148" stroke="#c59344" stroke-width="5" stroke-linecap="round"/>
-        <circle cx="295" cy="68" r="9" fill="none" stroke="#f9f5ee" stroke-width="3"/>
-        <circle cx="365" cy="68" r="9" fill="none" stroke="#f9f5ee" stroke-width="3"/>
-        <rect x="40" y="54" width="112" height="22" rx="11" fill="#c59344" fill-opacity="0.22"/>
-        <text x="96" y="69" text-anchor="middle" fill="#f3d6a2" font-size="10.5" font-family="sans-serif" font-weight="700">WALK-INS &amp; BOOKINGS</text>
-        <text x="40" y="114" fill="#faf8f4" font-size="22" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="40" y="140" fill="#d6cbba" font-size="13" font-family="sans-serif">Precision Cuts · Hot Towel Shaves</text>
-        <rect x="40" y="168" width="175" height="58" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#c59344" stroke-opacity="0.3"/>
-        <text x="54" y="191" fill="#c59344" font-size="11" font-weight="700" font-family="sans-serif">OPEN TODAY</text>
-        <text x="54" y="212" fill="#f9f5ee" font-size="13" font-family="sans-serif">${escapeXml(p.hours || "Tue–Sun · 9 AM – 8 PM")}</text>
-      </svg>`,
-
-    home_trades: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <defs>
-          <linearGradient id="bg-t" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#13264a"/><stop offset="100%" stop-color="#091326"/>
-          </linearGradient>
-        </defs>
-        <rect width="440" height="275" fill="url(#bg-t)"/>
-        <path d="M0 225 L440 165 L440 275 L0 275 Z" fill="#ea580c" fill-opacity="0.16"/>
-        <rect x="26" y="26" width="388" height="223" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
-        <path d="M310 95 L348 64 L386 95 V148 H310 Z" fill="none" stroke="#fb923c" stroke-width="4" stroke-linejoin="round"/>
-        <rect x="339" y="116" width="18" height="32" fill="#fb923c" fill-opacity="0.4"/>
-        <rect x="42" y="50" width="142" height="24" rx="4" fill="#ea580c"/>
-        <text x="113" y="66" text-anchor="middle" fill="#ffffff" font-size="11" font-family="sans-serif" font-weight="700">LICENSED &amp; INSURED</text>
-        <text x="42" y="110" fill="#ffffff" font-size="21" font-family="sans-serif" font-weight="800">${escapeXml(p.shortName)}</text>
-        <text x="42" y="135" fill="#cbd5e1" font-size="13" font-family="sans-serif">${escapeXml(p.categoryLabel)} · ${escapeXml(p.city || "Local Service")}</text>
-        <rect x="42" y="166" width="215" height="58" rx="8" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="56" y="190" fill="#fb923c" font-size="11" font-weight="700" font-family="sans-serif">SAME-DAY ESTIMATES</text>
-        <text x="56" y="211" fill="#ffffff" font-size="13" font-family="sans-serif">Upfront pricing · Clean jobsite</text>
-      </svg>`,
-
-    auto_service: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#12141a"/>
-        <line x1="0" y1="220" x2="440" y2="220" stroke="#dc2626" stroke-width="4"/>
-        <circle cx="332" cy="135" r="56" fill="none" stroke="#dc2626" stroke-width="6"/>
-        <circle cx="332" cy="135" r="32" fill="none" stroke="#9ca3af" stroke-width="3" stroke-dasharray="10 6"/>
-        <circle cx="332" cy="135" r="10" fill="#dc2626"/>
-        <rect x="38" y="48" width="150" height="24" rx="4" fill="#dc2626"/>
-        <text x="113" y="64" text-anchor="middle" fill="#fff" font-size="11" font-weight="700" font-family="sans-serif">CERTIFIED SERVICE BAY</text>
-        <text x="38" y="108" fill="#ffffff" font-size="21" font-weight="700" font-family="sans-serif">${escapeXml(p.shortName)}</text>
-        <text x="38" y="134" fill="#cbd5e1" font-size="13" font-family="sans-serif">Diagnostics · Repair · Alignment</text>
-        <rect x="38" y="162" width="210" height="42" rx="6" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="52" y="188" fill="#f3f4f6" font-size="12.5" font-family="sans-serif">Digital Inspection + Parts Warranty</text>
-      </svg>`,
-
-    medical_clinic: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#0d443e"/>
-        <circle cx="340" cy="128" r="70" fill="#14b8a6" fill-opacity="0.18"/>
-        <rect x="328" y="88" width="24" height="80" rx="5" fill="#5eead4"/>
-        <rect x="300" y="116" width="80" height="24" rx="5" fill="#5eead4"/>
-        <rect x="38" y="48" width="168" height="24" rx="12" fill="#5eead4" fill-opacity="0.22"/>
-        <text x="122" y="64" text-anchor="middle" fill="#ccfbf1" font-size="10.5" font-weight="700" font-family="sans-serif">ACCEPTING NEW PATIENTS</text>
-        <text x="38" y="110" fill="#ffffff" font-size="21" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="38" y="136" fill="#ccf2ec" font-size="13" font-family="sans-serif">${escapeXml(p.categoryLabel)} · Compassionate Care</text>
-        <rect x="38" y="166" width="212" height="58" rx="10" fill="#ffffff" fill-opacity="0.1"/>
-        <text x="52" y="190" fill="#99f6e4" font-size="11" font-weight="700" font-family="sans-serif">PATIENT PORTAL READY</text>
-        <text x="52" y="211" fill="#ffffff" font-size="12.5" font-family="sans-serif">Same-week appointments available</text>
-      </svg>`,
-
-    food_dining: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#2c140c"/>
-        <circle cx="335" cy="135" r="64" fill="none" stroke="#fdba74" stroke-width="3" stroke-opacity="0.6"/>
-        <circle cx="335" cy="135" r="46" fill="#c2410c" fill-opacity="0.35" stroke="#fdba74" stroke-opacity="0.4"/>
-        <path d="M312 135 Q335 102 358 135 Q335 162 312 135 Z" fill="#fed7aa" fill-opacity="0.75"/>
-        <rect x="38" y="48" width="150" height="24" rx="12" fill="#c2410c"/>
-        <text x="113" y="64" text-anchor="middle" fill="#fff7ed" font-size="10.5" font-weight="700" font-family="sans-serif">FRESH DAILY KITCHEN</text>
-        <text x="38" y="112" fill="#fff7ed" font-size="22" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="38" y="138" fill="#fed7aa" font-size="13" font-family="sans-serif">Handcrafted Flavors · ${escapeXml(p.city || "Local Favorite")}</text>
-        <rect x="38" y="168" width="205" height="54" rx="10" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="52" y="191" fill="#fdba74" font-size="11" font-weight="700" font-family="sans-serif">DINE-IN · TAKEOUT · CATERING</text>
-        <text x="52" y="211" fill="#fff7ed" font-size="12.5" font-family="sans-serif">Explore menu &amp; reserve in seconds</text>
-      </svg>`,
-
-    showroom_realty: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#1e1b18"/>
-        <rect x="20" y="20" width="400" height="235" fill="none" stroke="#a1743c" stroke-opacity="0.45"/>
-        <rect x="276" y="54" width="112" height="162" fill="#a1743c" fill-opacity="0.16" stroke="#d4af7a" stroke-opacity="0.6"/>
-        <rect x="296" y="76" width="72" height="118" fill="none" stroke="#f5efe6" stroke-opacity="0.45"/>
-        <rect x="42" y="52" width="142" height="22" fill="#a1743c" fill-opacity="0.26"/>
-        <text x="113" y="67" text-anchor="middle" fill="#e9cca0" font-size="10.5" font-weight="700" font-family="sans-serif">SIGNATURE COLLECTION</text>
-        <text x="42" y="114" fill="#faf7f0" font-size="21" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="42" y="140" fill="#d6cfc4" font-size="13" font-family="sans-serif">${escapeXml(p.categoryLabel)}</text>
-        <rect x="42" y="170" width="206" height="52" rx="6" fill="#ffffff" fill-opacity="0.06"/>
-        <text x="56" y="192" fill="#e9cca0" font-size="11" font-weight="700" font-family="sans-serif">SHOWROOM &amp; CONSULTATION</text>
-        <text x="56" y="211" fill="#faf7f0" font-size="12.5" font-family="sans-serif">Book site visit or catalog quote</text>
-      </svg>`,
-
-    hospitality_venue: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#191d32"/>
-        <path d="M275 215 V115 Q332 58 389 115 V215 Z" fill="#b78428" fill-opacity="0.18" stroke="#e5c176" stroke-width="2"/>
-        <line x1="255" y1="215" x2="408" y2="215" stroke="#e5c176" stroke-opacity="0.55" stroke-width="2"/>
-        <rect x="40" y="52" width="152" height="22" rx="11" fill="#b78428" fill-opacity="0.28"/>
-        <text x="116" y="67" text-anchor="middle" fill="#f6deb0" font-size="10.5" font-weight="700" font-family="sans-serif">STAYS &amp; CELEBRATIONS</text>
-        <text x="40" y="114" fill="#fbf7ee" font-size="21" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="40" y="140" fill="#d5d8e8" font-size="13" font-family="sans-serif">${escapeXml(p.city || "Prime Location")} Hospitality</text>
-        <rect x="40" y="170" width="198" height="54" rx="8" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="54" y="193" fill="#f6deb0" font-size="11" font-weight="700" font-family="sans-serif">DIRECT BOOKING RATES</text>
-        <text x="54" y="213" fill="#ffffff" font-size="12.5" font-family="sans-serif">Best tariff &amp; instant date check</text>
-      </svg>`,
-
-    outdoor_landscaping: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#122b1d"/>
-        <circle cx="336" cy="112" r="48" fill="#4ade80" fill-opacity="0.16" stroke="#86efac" stroke-opacity="0.5"/>
-        <path d="M260 225 Q335 162 425 225 Z" fill="#2f7d4b" fill-opacity="0.55"/>
-        <rect x="331" y="146" width="10" height="46" rx="3" fill="#a7f3d0" fill-opacity="0.5"/>
-        <rect x="38" y="50" width="152" height="24" rx="12" fill="#2f7d4b"/>
-        <text x="114" y="66" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700" font-family="sans-serif">RESIDENTIAL &amp; ESTATE</text>
-        <text x="38" y="112" fill="#f4f9f5" font-size="21" font-family="Georgia,serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="38" y="138" fill="#bbf7d0" font-size="13" font-family="sans-serif">${escapeXml(p.categoryLabel)}</text>
-        <rect x="38" y="168" width="206" height="54" rx="8" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="52" y="191" fill="#86efac" font-size="11" font-weight="700" font-family="sans-serif">ON-SITE PROPERTY WALKTHROUGH</text>
-        <text x="52" y="211" fill="#ffffff" font-size="12.5" font-family="sans-serif">Custom seasonal &amp; design plans</text>
-      </svg>`,
-
-    modern_local: (p) => `
-      <svg viewBox="0 0 440 275" width="100%" height="100%" aria-hidden="true">
-        <rect width="440" height="275" fill="#0f172a"/>
-        <rect x="275" y="52" width="122" height="170" rx="12" fill="#2563eb" fill-opacity="0.18" stroke="#60a5fa" stroke-opacity="0.5"/>
-        <line x1="295" y1="95" x2="375" y2="95" stroke="#93c5fd" stroke-width="5" stroke-linecap="round"/>
-        <line x1="295" y1="125" x2="360" y2="125" stroke="#ffffff" stroke-opacity="0.5" stroke-width="5" stroke-linecap="round"/>
-        <line x1="295" y1="155" x2="345" y2="155" stroke="#ffffff" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
-        <rect x="38" y="52" width="144" height="24" rx="6" fill="#2563eb"/>
-        <text x="110" y="68" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="700" font-family="sans-serif">TRUSTED LOCAL PROS</text>
-        <text x="38" y="114" fill="#f8fafc" font-size="21" font-family="sans-serif" font-weight="700">${escapeXml(p.shortName)}</text>
-        <text x="38" y="140" fill="#cbd5e1" font-size="13" font-family="sans-serif">${escapeXml(p.categoryLabel)} · ${escapeXml(p.city || "Local")}</text>
-        <rect x="38" y="170" width="210" height="52" rx="8" fill="#ffffff" fill-opacity="0.08"/>
-        <text x="52" y="193" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">DIRECT CLIENT INQUIRIES</text>
-        <text x="52" y="212" fill="#f8fafc" font-size="12.5" font-family="sans-serif">Fast response · Clear transparent quotes</text>
-      </svg>`,
-  };
-
-  function escapeXml(str) {
-    return String(str || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
   const TEMPLATES = {
     barber_salon: {
       id: "barber_salon",
       label: "Barbershop, Hair Salon & Grooming",
       shortLabel: "Barber & Salon",
       swatchBg: "#1c1611",
-      heroArt: ARTWORKS.barber_salon,
+      heroIcon: "scissors",
+      heroBadge: "Walk-Ins & Bookings",
+      heroTagline: "Precision Cuts · Hot Towel Shaves",
+      heroHighlights: (p) => [
+        { icon: "clock", label: "Hours Today", value: p.hours || "9 AM – 8 PM" },
+        { icon: "award", label: "Client Rating", value: "4.9 / 5.0" },
+        { icon: "map-pin", label: "Neighborhood", value: p.city || "Local Studio" },
+      ],
       eyebrow: (p) => `Signature Grooming & Style in ${areaText(p)}`,
       headline: (p) => `Sharp Cuts, Clean Fades & Effortless Style at ${p.name}`,
       subheadline: (p) =>
@@ -192,10 +41,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Chair & Studio Services",
       servicesSubtitle: (p) => `Unhurried craft and clean tools tailored to your hair, beard, and personal style at ${p.name}.`,
       services: (p) => [
-        { title: "Signature Cut & Finish", tag: "Popular", desc: "Consultation, precision scissor & clipper work, hot neck shave, and styling.", price: money(p, "$35", "₹350") },
-        { title: "Skin Fade & Line-Up", tag: "Precision", desc: "Seamless zero-gap or tapered fade blended cleanly with crisp razor detailing.", price: money(p, "$40", "₹450") },
-        { title: "Beard Sculpt & Hot Towel", tag: "Classic", desc: "Aromatic steam towel, straight-razor cheek lines, conditioning oil, and shape.", price: money(p, "$30", "₹300") },
-        { title: "Full Grooming Ritual", tag: "Combo", desc: "Signature haircut paired with beard sculpt, exfoliating wash, and scalp massage.", price: money(p, "$60", "₹699") },
+        { icon: "scissors", title: "Signature Cut & Finish", tag: "Popular", desc: "Consultation, precision scissor & clipper work, hot neck shave, and styling.", price: money(p, "$35", "₹350") },
+        { icon: "sparkles", title: "Skin Fade & Line-Up", tag: "Precision", desc: "Seamless zero-gap or tapered fade blended cleanly with crisp razor detailing.", price: money(p, "$40", "₹450") },
+        { icon: "flame", title: "Beard Sculpt & Hot Towel", tag: "Classic", desc: "Aromatic steam towel, straight-razor cheek lines, conditioning oil, and shape.", price: money(p, "$30", "₹300") },
+        { icon: "award", title: "Full Grooming Ritual", tag: "Combo", desc: "Signature haircut paired with beard sculpt, exfoliating wash, and scalp massage.", price: money(p, "$60", "₹699") },
       ],
       menuTitle: "The Service Board",
       menuSubtitle: "Transparent pricing with zero guesswork before you sit down.",
@@ -228,14 +77,21 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Plumbing, Roofing, HVAC, Electrical & Trades",
       shortLabel: "Home Trades",
       swatchBg: "#13264a",
-      heroArt: ARTWORKS.home_trades,
+      heroIcon: "wrench",
+      heroBadge: "Licensed & Insured",
+      heroTagline: "Upfront Quotes · Clean Jobsite Care",
+      heroHighlights: (p) => [
+        { icon: "zap", label: "Dispatch Speed", value: "Same-Day Slots" },
+        { icon: "shield-check", label: "Protection", value: "Warranty Backed" },
+        { icon: "clipboard-check", label: "Estimates", value: "100% Written Upfront" },
+      ],
       eyebrow: (p) => `${p.categoryLabel} Serving ${areaText(p)}`,
       headline: (p) => `Dependable ${p.categoryLabel} Done Right the First Time`,
       subheadline: (p) =>
         `${p.name} delivers prompt, licensed workmanship, upfront written estimates, and clean job sites for homeowners and commercial properties across ${areaText(p)}.`,
       ctaPrimary: "Request Free Estimate",
       ctaSecondary: "Explore Services",
-      stats: (p) => [
+      stats: () => [
         { value: "Licensed", label: "& Fully Insured" },
         { value: "Same-Day", label: "Dispatch Available" },
         { value: "100%", label: "Written Quotes" },
@@ -243,10 +99,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Core Capabilities",
       servicesSubtitle: (p) => `Honest diagnostics and durable repairs by ${p.name} without surprise invoice add-ons.`,
       services: (p) => [
-        { title: "Rapid Diagnostics & Repairs", tag: "Fast Dispatch", desc: "Pinpoint the root cause quickly and fix worn components to code.", price: money(p, "From $95", "Visit ₹499") },
-        { title: "Full Installations & Upgrades", tag: "Warranty", desc: "High-efficiency replacements, new lines, panels, or structural upgrades.", price: "Free Quote" },
-        { title: "Preventive Maintenance Check", tag: "Annual Plan", desc: "Multi-point safety inspection that prevents costly emergency failures.", price: money(p, "From $129", "From ₹999") },
-        { title: "Commercial & Priority Support", tag: "B2B Ready", desc: "Scheduled servicing and priority response for local businesses and landlords.", price: "Custom Plan" },
+        { icon: "zap", title: "Rapid Diagnostics & Repairs", tag: "Fast Dispatch", desc: "Pinpoint the root cause quickly and fix worn components to code.", price: money(p, "From $95", "Visit ₹499") },
+        { icon: "hammer", title: "Full Installations & Upgrades", tag: "Warranty", desc: "High-efficiency replacements, new lines, panels, or structural upgrades.", price: "Free Quote" },
+        { icon: "clipboard-check", title: "Preventive Maintenance Check", tag: "Annual Plan", desc: "Multi-point safety inspection that prevents costly emergency failures.", price: money(p, "From $129", "From ₹999") },
+        { icon: "building-2", title: "Commercial & Priority Support", tag: "B2B Ready", desc: "Scheduled servicing and priority response for local businesses and landlords.", price: "Custom Plan" },
       ],
       menuTitle: "What Homeowners Expect From Us",
       menuSubtitle: "Clear scopes, durable materials, and clean handovers.",
@@ -279,7 +135,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Auto Repair, Towing, Detailing & Tyres",
       shortLabel: "Auto & Tyre",
       swatchBg: "#1a1d24",
-      heroArt: ARTWORKS.auto_service,
+      heroIcon: "car",
+      heroBadge: "Certified Service Bay",
+      heroTagline: "Diagnostics · Repair · Alignment",
+      heroHighlights: () => [
+        { icon: "gauge", label: "Inspection", value: "Digital Multi-Point" },
+        { icon: "cog", label: "Parts Quality", value: "OEM Grade" },
+        { icon: "shield-check", label: "Coverage", value: "Parts & Labor Warranty" },
+      ],
       eyebrow: (p) => `${p.categoryLabel} in ${areaText(p)}`,
       headline: (p) => `Precision Diagnostics, Honest Auto Care at ${p.name}`,
       subheadline: (p) =>
@@ -294,10 +157,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Workshop & Roadside Services",
       servicesSubtitle: (p) => `Clear inspection reports and straight answers for daily drivers and commercial fleets at ${p.name}.`,
       services: (p) => [
-        { title: "Computer Diagnostics & Check Engine", tag: "Priority", desc: "Factory-level fault code scanning plus live electrical & mechanical testing.", price: money(p, "From $65", "From ₹500") },
-        { title: "Brakes, Tyres & Alignment", tag: "Safety", desc: "Precision balancing, alignment, brake pads, rotors, and tyre fitment.", price: money(p, "From $89", "From ₹799") },
-        { title: "Scheduled Maintenance & Oil", tag: "Routine", desc: "Synthetic oil service, filters, fluids, battery, and cooling checks.", price: money(p, "From $59", "From ₹1,499") },
-        { title: "Detailing, Body & Emergency Help", tag: "Restoration", desc: "Interior/exterior restoration, towing support, or collision repair.", price: "Free Quote" },
+        { icon: "gauge", title: "Computer Diagnostics & Check Engine", tag: "Priority", desc: "Factory-level fault code scanning plus live electrical & mechanical testing.", price: money(p, "From $65", "From ₹500") },
+        { icon: "disc", title: "Brakes, Tyres & Alignment", tag: "Safety", desc: "Precision balancing, alignment, brake pads, rotors, and tyre fitment.", price: money(p, "From $89", "From ₹799") },
+        { icon: "wrench", title: "Scheduled Maintenance & Oil", tag: "Routine", desc: "Synthetic oil service, filters, fluids, battery, and cooling checks.", price: money(p, "From $59", "From ₹1,499") },
+        { icon: "car", title: "Detailing, Body & Emergency Help", tag: "Restoration", desc: "Interior/exterior restoration, towing support, or collision repair.", price: "Free Quote" },
       ],
       menuTitle: "Digital Vehicle Health Standards",
       menuSubtitle: "We show you what matters now vs what can wait.",
@@ -330,7 +193,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Dental, Chiropractic, Hospital & Diagnostics",
       shortLabel: "Clinic & Health",
       swatchBg: "#0f524a",
-      heroArt: ARTWORKS.medical_clinic,
+      heroIcon: "stethoscope",
+      heroBadge: "Accepting New Patients",
+      heroTagline: "Compassionate, Evidence-Based Care",
+      heroHighlights: () => [
+        { icon: "calendar-check", label: "Scheduling", value: "Same-Week Visits" },
+        { icon: "heart-pulse", label: "Standard", value: "Minimal Wait Times" },
+        { icon: "shield-check", label: "Hygiene", value: "Clinical Sterilization" },
+      ],
       eyebrow: (p) => `Patient-First ${p.categoryLabel} · ${areaText(p)}`,
       headline: (p) => `Gentle, Modern Care Centered Around Your Comfort`,
       subheadline: (p) =>
@@ -345,10 +215,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Clinical Care & Treatments",
       servicesSubtitle: (p) => `Evidence-based care tailored to your goals—without rushed waiting rooms at ${p.name}.`,
       services: (p) => [
-        { title: "Comprehensive Initial Evaluation", tag: "New Patients", desc: "Thorough health consultation, digital evaluation, and clear care roadmap.", price: money(p, "Consult", "₹400 Consult") },
-        { title: "Preventive & Routine Care", tag: "Family Care", desc: "Ongoing checkups, screenings, hygiene, and wellness plans for all ages.", price: "Transparent Fees" },
-        { title: "Targeted Pain & Specialist Care", tag: "Restorative", desc: "Gentle restorative procedures, targeted alignment, or diagnostic panels.", price: "Custom Plan" },
-        { title: "Urgent Same-Day Relief", tag: "Priority", desc: "Dedicated daily slots reserved for sudden pain, fever, or urgent test needs.", price: "Call / Walk-In" },
+        { icon: "stethoscope", title: "Comprehensive Initial Evaluation", tag: "New Patients", desc: "Thorough health consultation, digital evaluation, and clear care roadmap.", price: money(p, "Consult", "₹400 Consult") },
+        { icon: "smile", title: "Preventive & Routine Care", tag: "Family Care", desc: "Ongoing checkups, screenings, hygiene, and wellness plans for all ages.", price: "Transparent Fees" },
+        { icon: "microscope", title: "Targeted Pain & Specialist Care", tag: "Restorative", desc: "Gentle restorative procedures, targeted alignment, or diagnostic panels.", price: "Custom Plan" },
+        { icon: "activity", title: "Urgent Same-Day Relief", tag: "Priority", desc: "Dedicated daily slots reserved for sudden pain, fever, or urgent test needs.", price: "Call / Walk-In" },
       ],
       menuTitle: "What Makes Visits Stress-Free",
       menuSubtitle: "Clarity, hygiene, and attentive doctors.",
@@ -381,7 +251,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Restaurant, Cafe, Bakery & Specialty Food",
       shortLabel: "Food & Bistro",
       swatchBg: "#431d12",
-      heroArt: ARTWORKS.food_dining,
+      heroIcon: "utensils-crossed",
+      heroBadge: "Fresh Daily Kitchen",
+      heroTagline: "Dine-In · Pickup · Custom Catering",
+      heroHighlights: () => [
+        { icon: "chef-hat", label: "Preparation", value: "Cooked Fresh Daily" },
+        { icon: "shopping-bag", label: "Takeout", value: "Hot & Ready Pickup" },
+        { icon: "cake", label: "Events", value: "Custom Party Trays" },
+      ],
       eyebrow: (p) => `Fresh Daily Kitchen · ${areaText(p)}`,
       headline: (p) => `Crafted Fresh Every Morning at ${p.name}`,
       subheadline: (p) =>
@@ -396,10 +273,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Dine-In, Takeout & Events",
       servicesSubtitle: (p) => `Everything locals love about ${p.name}—now effortless to browse and book online.`,
       services: (p) => [
-        { title: "Chef's Signature Plates", tag: "House Special", desc: "Prepared to order from family recipes with peak seasonal ingredients.", price: money(p, "$14–$24", "₹220–₹480") },
-        { title: "Artisan Bakery & Gift Boxes", tag: "Fresh Batch", desc: "Custom cakes, pastries, or curated specialty gift packs made to order.", price: money(p, "From $25", "From ₹450") },
-        { title: "Quick Call-Ahead Pickup", tag: "Skip the Line", desc: "Order ahead for lunch breaks or family dinners packed hot and fresh.", price: "Zero Wait" },
-        { title: "Private & Office Catering", tag: "Events", desc: "Abundant party platters and custom menus for birthdays, offices & celebrations.", price: "Custom Quote" },
+        { icon: "utensils", title: "Chef's Signature Plates", tag: "House Special", desc: "Prepared to order from family recipes with peak seasonal ingredients.", price: money(p, "$14–$24", "₹220–₹480") },
+        { icon: "coffee", title: "Artisan Bakery & Gift Boxes", tag: "Fresh Batch", desc: "Custom cakes, pastries, or curated specialty gift packs made to order.", price: money(p, "From $25", "From ₹450") },
+        { icon: "shopping-bag", title: "Quick Call-Ahead Pickup", tag: "Skip the Line", desc: "Order ahead for lunch breaks or family dinners packed hot and fresh.", price: "Zero Wait" },
+        { icon: "chef-hat", title: "Private & Office Catering", tag: "Events", desc: "Abundant party platters and custom menus for birthdays, offices & celebrations.", price: "Custom Quote" },
       ],
       menuTitle: "Menu Highlights",
       menuSubtitle: "A quick preview of guest favorites.",
@@ -432,7 +309,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Builders, Marble, Interiors, Furniture & Jewellery",
       shortLabel: "Showroom & Realty",
       swatchBg: "#26211c",
-      heroArt: ARTWORKS.showroom_realty,
+      heroIcon: "building-2",
+      heroBadge: "Signature Collection",
+      heroTagline: "Showroom Visits · Custom Project Quotes",
+      heroHighlights: () => [
+        { icon: "gem", label: "Craftsmanship", value: "Curated Finishes" },
+        { icon: "ruler", label: "Site Visits", value: "Exact Measurements" },
+        { icon: "layers", label: "Project Supply", value: "Trade & Family Ready" },
+      ],
       eyebrow: (p) => `${p.categoryLabel} · ${areaText(p)}`,
       headline: (p) => `Timeless Materials & Craftsmanship by ${p.name}`,
       subheadline: (p) =>
@@ -447,10 +331,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Signature Offerings",
       servicesSubtitle: (p) => `Designed to help homeowners, architects, and families make confident long-term choices with ${p.name}.`,
       services: () => [
-        { title: "Flagship Showroom Collection", tag: "In Stock", desc: "Handpicked designs and finishes ready to inspect in person with true color accuracy.", price: "Visit Showroom" },
-        { title: "Bespoke Custom Orders", tag: "Tailored", desc: "Custom sizing, finish pairing, and project execution tailored to your space or occasion.", price: "Free Quote" },
-        { title: "Architect & Project Supply", tag: "Trade Pricing", desc: "Reliable scheduling and bulk quantity support for new builds and renovations.", price: "Priority Support" },
-        { title: "On-Site Measurement & Guidance", tag: "End-to-End", desc: "Site walkthroughs, floorplan suggestions, and clean installation oversight.", price: "By Appointment" },
+        { icon: "armchair", title: "Flagship Showroom Collection", tag: "In Stock", desc: "Handpicked designs and finishes ready to inspect in person with true color accuracy.", price: "Visit Showroom" },
+        { icon: "gem", title: "Bespoke Custom Orders", tag: "Tailored", desc: "Custom sizing, finish pairing, and project execution tailored to your space or occasion.", price: "Free Quote" },
+        { icon: "compass", title: "Architect & Project Supply", tag: "Trade Pricing", desc: "Reliable scheduling and bulk quantity support for new builds and renovations.", price: "Priority Support" },
+        { icon: "ruler", title: "On-Site Measurement & Guidance", tag: "End-to-End", desc: "Site walkthroughs, floorplan suggestions, and clean installation oversight.", price: "By Appointment" },
       ],
       menuTitle: "Client Experience Standards",
       menuSubtitle: "Why discerning families and builders partner with us.",
@@ -483,7 +367,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Hotels, Lodging, Resorts & Banquet Halls",
       shortLabel: "Hotel & Venue",
       swatchBg: "#1b1f36",
-      heroArt: ARTWORKS.hospitality_venue,
+      heroIcon: "hotel",
+      heroBadge: "Stays & Celebrations",
+      heroTagline: "Direct Booking Tariffs · Zero OTA Fees",
+      heroHighlights: () => [
+        { icon: "bed-double", label: "Accommodations", value: "AC Suites & Rooms" },
+        { icon: "sparkles", label: "Events", value: "Banquet & Weddings" },
+        { icon: "clock", label: "Front Desk", value: "24/7 Guest Support" },
+      ],
       eyebrow: (p) => `Warm Hospitality & Events · ${areaText(p)}`,
       headline: (p) => `Comfortable Stays & Memorable Celebrations at ${p.name}`,
       subheadline: (p) =>
@@ -498,10 +389,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Accommodations & Event Spaces",
       servicesSubtitle: (p) => `Everything business travelers, families, and celebration hosts need at ${p.name}.`,
       services: (p) => [
-        { title: "Executive & Family Suites", tag: "Rooms", desc: "Spotless AC rooms, plush bedding, high-speed Wi-Fi, and room service.", price: money(p, "From $110/nt", "From ₹2,400/nt") },
-        { title: "Wedding & Banquet Hall", tag: "Events", desc: "Spacious pillar-free hall for weddings, receptions, engagements, and conferences.", price: "Custom Package" },
-        { title: "Custom Event Dining & Decor", tag: "Full Service", desc: "Curated vegetarian/multi-cuisine menus and stage seating tailored to your guest list.", price: "Per Plate / Hall" },
-        { title: "Ample Parking & Concierge", tag: "Convenient", desc: "Easy highway/station access, secure guest parking, and group block bookings.", price: "Included" },
+        { icon: "bed-double", title: "Executive & Family Suites", tag: "Rooms", desc: "Spotless AC rooms, plush bedding, high-speed Wi-Fi, and room service.", price: money(p, "From $110/nt", "From ₹2,400/nt") },
+        { icon: "sparkles", title: "Wedding & Banquet Hall", tag: "Events", desc: "Spacious pillar-free hall for weddings, receptions, engagements, and conferences.", price: "Custom Package" },
+        { icon: "utensils", title: "Custom Event Dining & Decor", tag: "Full Service", desc: "Curated vegetarian/multi-cuisine menus and stage seating tailored to your guest list.", price: "Per Plate / Hall" },
+        { icon: "car", title: "Ample Parking & Concierge", tag: "Convenient", desc: "Easy highway/station access, secure guest parking, and group block bookings.", price: "Included" },
       ],
       menuTitle: "Direct Booking Highlights",
       menuSubtitle: "Skip third-party booking commissions by inquiring direct.",
@@ -534,7 +425,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Landscaping, Tree Care, Pools & Outdoor Design",
       shortLabel: "Outdoor & Pool",
       swatchBg: "#122b1d",
-      heroArt: ARTWORKS.outdoor_landscaping,
+      heroIcon: "trees",
+      heroBadge: "Residential & Estates",
+      heroTagline: "On-Site Walkthroughs & Scheduled Crews",
+      heroHighlights: () => [
+        { icon: "calendar-check", label: "Reliability", value: "Fixed Weekly Routes" },
+        { icon: "droplets", label: "Irrigation & Pools", value: "Balanced Chemistry" },
+        { icon: "shield-check", label: "Property Care", value: "Insured Local Crews" },
+      ],
       eyebrow: (p) => `${p.categoryLabel} in ${areaText(p)}`,
       headline: (p) => `Elevate Your Curb Appeal & Outdoor Living With ${p.name}`,
       subheadline: (p) =>
@@ -549,10 +447,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "Outdoor Care & Design",
       servicesSubtitle: (p) => `Keep your property healthy, vibrant, and effortless year-round with ${p.name}.`,
       services: (p) => [
-        { title: "Design, Hardscape & Stonework", tag: "Custom Build", desc: "Patios, walkways, retaining walls, mulching beds, and planting architecture.", price: "Site Quote" },
-        { title: "Weekly Maintenance & Pool Care", tag: "Recurring", desc: "Reliable mowing, chemical balancing, skimming, edging, and cleanups.", price: money(p, "From $140/mo", "Monthly Plan") },
-        { title: "Tree Pruning & Safe Removal", tag: "Certified Crew", desc: "Canopy shaping, storm-damage clearing, and stump grinding with full cleanup.", price: "Free Estimate" },
-        { title: "Spring / Fall Property Refresh", tag: "Seasonal", desc: "Deep aeration, sod installation, drainage grading, and bed refreshes.", price: money(p, "From $249", "Seasonal Quote") },
+        { icon: "compass", title: "Design, Hardscape & Stonework", tag: "Custom Build", desc: "Patios, walkways, retaining walls, mulching beds, and planting architecture.", price: "Site Quote" },
+        { icon: "droplets", title: "Weekly Maintenance & Pool Care", tag: "Recurring", desc: "Reliable mowing, chemical balancing, skimming, edging, and cleanups.", price: money(p, "From $140/mo", "Monthly Plan") },
+        { icon: "trees", title: "Tree Pruning & Safe Removal", tag: "Certified Crew", desc: "Canopy shaping, storm-damage clearing, and stump grinding with full cleanup.", price: "Free Estimate" },
+        { icon: "sprout", title: "Spring / Fall Property Refresh", tag: "Seasonal", desc: "Deep aeration, sod installation, drainage grading, and bed refreshes.", price: money(p, "From $249", "Seasonal Quote") },
       ],
       menuTitle: "Why Homeowners Stick With Us",
       menuSubtitle: "Consistent crews, clean equipment, healthy yards.",
@@ -585,7 +483,14 @@ window.GEMRIDGE_CATALOG = (function () {
       label: "Local Studio, Retail, CPA & Professional Services",
       shortLabel: "Local Business",
       swatchBg: "#1e293b",
-      heroArt: ARTWORKS.modern_local,
+      heroIcon: "briefcase",
+      heroBadge: "Trusted Local Pros",
+      heroTagline: "Direct Advisory · Transparent Quotes",
+      heroHighlights: () => [
+        { icon: "user-check", label: "Point of Contact", value: "Direct Specialist" },
+        { icon: "clock", label: "Response Time", value: "Within 24 Hours" },
+        { icon: "file-check", label: "Pricing", value: "Upfront Scope" },
+      ],
       eyebrow: (p) => `Dedicated ${p.categoryLabel} · ${areaText(p)}`,
       headline: (p) => `Trusted Expertise & Personal Service at ${p.name}`,
       subheadline: (p) =>
@@ -600,10 +505,10 @@ window.GEMRIDGE_CATALOG = (function () {
       servicesTitle: "How We Help",
       servicesSubtitle: (p) => `Tailored support and straightforward pricing designed for ${areaText(p)} clients.`,
       services: () => [
-        { title: "Core Advisory & Client Service", tag: "Flagship", desc: "Personalized one-on-one work tailored directly to your requirements and timeline.", price: "Transparent Quote" },
-        { title: "Custom Packages & Orders", tag: "Tailored", desc: "Flexible scopes designed around individuals, families, or growing businesses.", price: "Free Estimate" },
-        { title: "Ongoing Support Plans", tag: "Retainer", desc: "Year-round priority guidance so nothing slips through the cracks.", price: "Monthly / Annual" },
-        { title: "Quick Assessment & Audit", tag: "Starter", desc: "Fast initial review with actionable next steps before making a larger commitment.", price: "Book Intro" },
+        { icon: "briefcase", title: "Core Advisory & Client Service", tag: "Flagship", desc: "Personalized one-on-one work tailored directly to your requirements and timeline.", price: "Transparent Quote" },
+        { icon: "target", title: "Custom Packages & Orders", tag: "Tailored", desc: "Flexible scopes designed around individuals, families, or growing businesses.", price: "Free Estimate" },
+        { icon: "trending-up", title: "Ongoing Support Plans", tag: "Retainer", desc: "Year-round priority guidance so nothing slips through the cracks.", price: "Monthly / Annual" },
+        { icon: "file-check", title: "Quick Assessment & Audit", tag: "Starter", desc: "Fast initial review with actionable next steps before making a larger commitment.", price: "Book Intro" },
       ],
       menuTitle: "What Clients Value Most",
       menuSubtitle: "Responsive communication and dependable outcomes.",
@@ -632,7 +537,6 @@ window.GEMRIDGE_CATALOG = (function () {
     },
   };
 
-  // Keyword matcher mapping any CRM category or ?c= slug cleanly to one of the 9 bespoke templates
   const KEYWORD_RULES = [
     ["barber_salon", /(barber|hair\s?salon|nail|lash|beauty|spa|tattoo|henna|grooming|parlour|parlor)/i],
     ["auto_service", /(auto|car\b|collision|towing|mechanic|diesel|tyre|tire|detailing|glass|wheel)/i],

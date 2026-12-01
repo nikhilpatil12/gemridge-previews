@@ -1,4 +1,4 @@
-/* Modular DOM Renderer + Interactive Preview Modal + Showcase Picker */
+/* Modular DOM Renderer using Official Lucide Icons (window.GEMRIDGE_ICONS) */
 
 window.GEMRIDGE_RENDERER = (function () {
   function esc(str) {
@@ -8,6 +8,11 @@ window.GEMRIDGE_RENDERER = (function () {
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function icon(name, size = 18, cls = "", fill = "none") {
+    if (!window.GEMRIDGE_ICONS) return "";
+    return window.GEMRIDGE_ICONS.svg(name, { size, className: cls, fill });
   }
 
   function valOrCall(v, profile) {
@@ -47,19 +52,21 @@ window.GEMRIDGE_RENDERER = (function () {
     const reviews = profile.reviews || valOrCall(tpl.reviews, profile);
     const faqs = profile.faqs || valOrCall(tpl.faqs, profile);
     const stats = valOrCall(tpl.stats, profile);
+    const heroHighlights = valOrCall(tpl.heroHighlights, profile);
     const eyebrow = valOrCall(tpl.eyebrow, profile);
     const headline = profile.tagline || valOrCall(tpl.headline, profile);
     const subheadline = valOrCall(tpl.subheadline, profile);
     const waUrl = profile.market === "ratnagiri"
       ? whatsappHref(profile, `Namaskar ${profile.name}! I saw your website and wanted to inquire.`)
       : "";
+    const starsHtml = Array.from({ length: 5 }, () => icon("star", 15, "", "currentColor")).join("");
 
     const root = document.getElementById("appRoot");
     root.innerHTML = `
       <header class="site-header">
         <div class="container nav-bar">
           <a href="#top" class="brand-lockup">
-            <span class="brand-mark">${esc(profile.initials)}</span>
+            <span class="brand-mark">${icon(tpl.heroIcon, 20)}</span>
             <span class="brand-text">
               <span class="brand-name">${esc(profile.name)}</span>
               <span class="brand-loc">${esc(profile.city ? `${profile.city}${profile.state ? `, ${profile.state}` : ""}` : profile.categoryLabel)}</span>
@@ -73,7 +80,7 @@ window.GEMRIDGE_RENDERER = (function () {
             <a href="#contact">Contact</a>
           </nav>
           <div class="nav-actions">
-            ${profile.phone ? `<a class="nav-phone" href="${esc(cleanTelHref(profile.phone))}">${esc(profile.phone)}</a>` : ""}
+            ${profile.phone ? `<a class="nav-phone" href="${esc(cleanTelHref(profile.phone))}">${icon("phone", 14)} ${esc(profile.phone)}</a>` : ""}
             <button type="button" class="btn btn-primary js-open-modal" data-service="${esc(tpl.ctaPrimary)}">${esc(tpl.ctaPrimary)}</button>
           </div>
         </div>
@@ -87,10 +94,10 @@ window.GEMRIDGE_RENDERER = (function () {
               <h1 class="hero-title">${esc(headline)}</h1>
               <p class="hero-sub">${esc(subheadline)}</p>
               <div class="hero-cta-row">
-                <button type="button" class="btn btn-primary js-open-modal">${esc(tpl.ctaPrimary)}</button>
+                <button type="button" class="btn btn-primary js-open-modal">${icon("calendar", 17)} ${esc(tpl.ctaPrimary)}</button>
                 ${waUrl
-                  ? `<a class="btn btn-outline" href="${esc(waUrl)}" target="_blank" rel="noopener">WhatsApp Inquiry</a>`
-                  : `<a class="btn btn-outline" href="#services">${esc(tpl.ctaSecondary)}</a>`}
+                  ? `<a class="btn btn-outline" href="${esc(waUrl)}" target="_blank" rel="noopener">${icon("message-circle", 17)} WhatsApp Inquiry</a>`
+                  : `<a class="btn btn-outline" href="#services">${esc(tpl.ctaSecondary)} ${icon("arrow-right", 16)}</a>`}
               </div>
               <div class="hero-trust-row">
                 ${stats.map((st) => `
@@ -101,14 +108,31 @@ window.GEMRIDGE_RENDERER = (function () {
                 `).join("")}
               </div>
             </div>
+
             <div class="hero-visual-card">
-              <div class="hero-art-box">${tpl.heroArt(profile)}</div>
+              <div class="hero-art-box">
+                <div class="hero-spotlight-top">
+                  <div class="hero-spotlight-emblem">${icon(tpl.heroIcon, 26)}</div>
+                  <span class="hero-spotlight-pill">${icon("check-circle-2", 13)} ${esc(tpl.heroBadge || "Verified Local")}</span>
+                </div>
+                <h2 class="hero-spotlight-name">${esc(profile.name)}</h2>
+                <p class="hero-spotlight-sub">${esc(tpl.heroTagline || profile.categoryLabel)}</p>
+                <div class="hero-spotlight-list">
+                  ${(heroHighlights || []).map((hl) => `
+                    <div class="hero-spotlight-row">
+                      <span class="hs-icon">${icon(hl.icon, 16)}</span>
+                      <strong>${esc(hl.label)}</strong>
+                      <span class="hs-val">${esc(hl.value)}</span>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
               <div class="hero-card-meta">
                 <div>
                   <div class="hero-card-badge">${esc(profile.name)}</div>
                   <div class="hero-card-sub">${esc(profile.categoryLabel)} · ${esc(profile.city || "Local")}</div>
                 </div>
-                <button type="button" class="btn btn-primary js-open-modal" style="padding:0.5rem 0.9rem;font-size:0.82rem;">Inquire Now</button>
+                <button type="button" class="btn btn-primary js-open-modal" style="padding:0.5rem 0.9rem;font-size:0.82rem;">Inquire Now ${icon("arrow-right", 15)}</button>
               </div>
             </div>
           </div>
@@ -124,17 +148,17 @@ window.GEMRIDGE_RENDERER = (function () {
               <p class="section-lead">${esc(valOrCall(tpl.servicesSubtitle, profile))}</p>
             </div>
             <div class="services-grid">
-              ${services.map((svc, idx) => `
+              ${services.map((svc) => `
                 <article class="service-card">
                   <div class="service-top">
-                    <span class="service-num">0${idx + 1}</span>
+                    <span class="service-icon-box">${icon(svc.icon || tpl.heroIcon, 19)}</span>
                     ${svc.tag ? `<span class="service-tag">${esc(svc.tag)}</span>` : ""}
                   </div>
                   <h3>${esc(svc.title)}</h3>
                   <p>${esc(svc.desc)}</p>
                   <div class="service-foot">
                     <span>${esc(svc.price || "Ask for Quote")}</span>
-                    <button type="button" class="service-link js-open-modal" data-service="${esc(svc.title)}">Request &rarr;</button>
+                    <button type="button" class="service-link js-open-modal" data-service="${esc(svc.title)}">Request ${icon("arrow-right", 14)}</button>
                   </div>
                 </article>
               `).join("")}
@@ -174,7 +198,7 @@ window.GEMRIDGE_RENDERER = (function () {
                   </li>
                 `).join("")}
               </ul>
-              <button type="button" class="btn btn-primary btn-block js-open-modal" style="margin-top:1.25rem;">${esc(tpl.ctaPrimary)}</button>
+              <button type="button" class="btn btn-primary btn-block js-open-modal" style="margin-top:1.25rem;">${icon("calendar", 17)} ${esc(tpl.ctaPrimary)}</button>
             </div>
           </div>
         </section>
@@ -191,7 +215,7 @@ window.GEMRIDGE_RENDERER = (function () {
             <div class="reviews-grid">
               ${reviews.map((rv) => `
                 <article class="review-card">
-                  <div class="review-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <div class="review-stars" aria-label="5 stars">${starsHtml}</div>
                   <p class="review-quote">“${esc(rv.quote)}”</p>
                   <div class="review-author">${esc(rv.author)}</div>
                 </article>
@@ -210,7 +234,7 @@ window.GEMRIDGE_RENDERER = (function () {
             <div class="faq-list">
               ${faqs.map((fq, idx) => `
                 <details class="faq-item"${idx === 0 ? " open" : ""}>
-                  <summary>${esc(fq.q)} <span>+</span></summary>
+                  <summary>${esc(fq.q)} ${icon("chevron-down", 16)}</summary>
                   <p>${esc(fq.a)}</p>
                 </details>
               `).join("")}
@@ -229,20 +253,20 @@ window.GEMRIDGE_RENDERER = (function () {
                 </p>
                 <div class="contact-meta">
                   <div class="contact-chip">
-                    <span>Location</span>
+                    <span class="contact-chip-label">${icon("map-pin", 13)} Location</span>
                     <strong>${esc(profile.city ? `${profile.city}${profile.state ? `, ${profile.state}` : ""}` : "Local Service Area")}</strong>
                   </div>
                   <div class="contact-chip">
-                    <span>Phone</span>
+                    <span class="contact-chip-label">${icon("phone", 13)} Phone</span>
                     <strong><a href="${esc(cleanTelHref(profile.phone))}">${esc(profile.phone || "Available by Request")}</a></strong>
                   </div>
                   ${profile.email ? `
                     <div class="contact-chip">
-                      <span>Email</span>
+                      <span class="contact-chip-label">${icon("mail", 13)} Email</span>
                       <strong>${esc(profile.email)}</strong>
                     </div>` : ""}
                   <div class="contact-chip">
-                    <span>Hours</span>
+                    <span class="contact-chip-label">${icon("clock", 13)} Hours</span>
                     <strong>${esc(profile.hours || "Mon–Sat · Open Daily")}</strong>
                   </div>
                 </div>
@@ -250,10 +274,10 @@ window.GEMRIDGE_RENDERER = (function () {
               <div class="contact-action-box">
                 <h3 style="margin:0;font-family:var(--font-display);font-size:1.35rem;">Direct Inquiry</h3>
                 <p style="margin:0;font-size:0.86rem;color:var(--hero-muted);">Customers land here ready to call, message, or book directly with zero friction.</p>
-                <button type="button" class="btn btn-primary btn-block js-open-modal">${esc(tpl.ctaPrimary)}</button>
+                <button type="button" class="btn btn-primary btn-block js-open-modal">${icon("calendar", 17)} ${esc(tpl.ctaPrimary)}</button>
                 ${waUrl
-                  ? `<a class="btn btn-outline btn-block" href="${esc(waUrl)}" target="_blank" rel="noopener">Chat on WhatsApp</a>`
-                  : `<a class="btn btn-outline btn-block" href="${esc(cleanTelHref(profile.phone))}">Call ${esc(profile.phone)}</a>`}
+                  ? `<a class="btn btn-outline btn-block" href="${esc(waUrl)}" target="_blank" rel="noopener">${icon("message-circle", 17)} Chat on WhatsApp</a>`
+                  : `<a class="btn btn-outline btn-block" href="${esc(cleanTelHref(profile.phone))}">${icon("phone", 16)} Call ${esc(profile.phone)}</a>`}
               </div>
             </div>
           </div>
@@ -288,6 +312,9 @@ window.GEMRIDGE_RENDERER = (function () {
     const svcSelect = document.getElementById("reqService");
     const subtitle = document.getElementById("modalSubtitle");
     const titleEl = document.getElementById("modalTitle");
+    const checkIconWrap = backdrop ? backdrop.querySelector(".confirm-check") : null;
+
+    if (checkIconWrap) checkIconWrap.innerHTML = icon("check-circle-2", 26);
 
     if (subtitle) {
       subtitle.textContent = `Send a quick request directly to ${profile.name}${profile.city ? ` (${profile.city})` : ""}.`;
@@ -337,7 +364,7 @@ window.GEMRIDGE_RENDERER = (function () {
           `On your live site, ${senderName}'s "${chosenSvc}" request routes straight to ${profile.name}'s inbox & WhatsApp.`;
         const actions = document.getElementById("confirmActions");
         actions.innerHTML = `
-          ${waUrl ? `<a class="btn btn-primary" href="${esc(waUrl)}" target="_blank" rel="noopener">Open WhatsApp</a>` : ""}
+          ${waUrl ? `<a class="btn btn-primary" href="${esc(waUrl)}" target="_blank" rel="noopener">${icon("message-circle", 17)} Open WhatsApp</a>` : ""}
           <button type="button" class="btn btn-outline-dark" id="btnModalDone">Close Preview Dialog</button>
         `;
         document.getElementById("btnModalDone").onclick = closeModal;
@@ -353,12 +380,12 @@ window.GEMRIDGE_RENDERER = (function () {
 
     const templates = window.GEMRIDGE_CATALOG.listTemplates();
     const samples = [
-      { label: "Tha Barber Shop", slug: "tha_barber_shop", tpl: "barber_salon", city: "Columbus, OH" },
-      { label: "Bella Plumbing", slug: "bella_plumbing", tpl: "home_trades", city: "Powell, OH" },
-      { label: "Gajanan Builders & Developers", slug: "gajanan_builders_and_developers", tpl: "showroom_realty", city: "Ratnagiri (MIDC)" },
-      { label: "Diwakar's Dental Care", slug: "diwakars_dental_care", tpl: "medical_clinic", city: "Ratnagiri" },
-      { label: "Hotel Giriratna Railotel", slug: "hotel_giriratna_railotel", tpl: "hospitality_venue", city: "Ratnagiri" },
-      { label: "Jagrut Tyres", slug: "jagrut_tyres", tpl: "auto_service", city: "Ratnagiri" },
+      { label: "Tha Barber Shop", slug: "tha_barber_shop" },
+      { label: "Bella Plumbing", slug: "bella_plumbing" },
+      { label: "Gajanan Builders & Developers", slug: "gajanan_builders_and_developers" },
+      { label: "Diwakar's Dental Care", slug: "diwakars_dental_care" },
+      { label: "Hotel Giriratna Railotel", slug: "hotel_giriratna_railotel" },
+      { label: "Jagrut Tyres", slug: "jagrut_tyres" },
     ];
 
     const root = document.getElementById("appRoot");
@@ -391,7 +418,7 @@ window.GEMRIDGE_RENDERER = (function () {
                 <option value="ratnagiri">Ratnagiri, MH (₹ + WhatsApp)</option>
               </select>
             </div>
-            <button type="submit" class="btn btn-primary">Launch Preview</button>
+            <button type="submit" class="btn btn-primary">${icon("external-link", 16)} Launch Preview</button>
           </form>
 
           <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
@@ -412,15 +439,18 @@ window.GEMRIDGE_RENDERER = (function () {
               <span class="section-kicker">9 Industry Templates</span>
               <h2 class="section-title">Choose a Template to Inspect</h2>
             </div>
-            <p class="section-lead">Each template has bespoke color surfaces, font pairings, service pricing cards, reviews, FAQs, and WhatsApp/Call booking modals.</p>
+            <p class="section-lead">Each template uses official Lucide icons, bespoke color surfaces, typography, pricing cards, reviews, FAQs, and booking modals.</p>
           </div>
           <div class="showcase-grid">
             ${templates.map((t) => `
               <article class="showcase-card">
-                <div class="showcase-swatch" style="background:${esc(t.swatchBg)};">
-                  <div>
-                    <strong style="font-size:1.05rem;">${esc(t.shortLabel)}</strong>
-                    <div style="font-size:0.76rem;opacity:0.8;">Theme key: ${esc(t.id)}</div>
+                <div class="showcase-swatch" style="background:${esc(t.swatchBg)};align-items:center;">
+                  <div style="display:flex;align-items:center;gap:0.75rem;">
+                    <span class="hero-spotlight-emblem" style="width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,0.14);color:#fff;box-shadow:none;">${icon(t.heroIcon, 20)}</span>
+                    <div>
+                      <strong style="font-size:1.05rem;">${esc(t.shortLabel)}</strong>
+                      <div style="font-size:0.76rem;opacity:0.8;">Theme key: ${esc(t.id)}</div>
+                    </div>
                   </div>
                   <span class="preview-pill" style="background:rgba(255,255,255,0.15);color:#fff;border-color:rgba(255,255,255,0.25);">Ready</span>
                 </div>
