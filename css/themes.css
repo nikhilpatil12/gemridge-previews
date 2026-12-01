@@ -1,0 +1,171 @@
+/* ==================== 9 Bespoke Industry Visual Themes ==================== */
+
+/* 1. Barber & Salon: Obsidian Heritage & Brass */
+body.theme-barber_salon {
+  --bg: #f6f1e8;
+  --bg-alt: #ebe3d5;
+  --surface: #fffdf9;
+  --ink: #171411;
+  --muted: #62584c;
+  --border: rgba(23, 20, 17, 0.13);
+  --accent: #c59344;
+  --accent-ink: #14110d;
+  --accent-soft: rgba(197, 147, 68, 0.18);
+  --hero-bg: radial-gradient(circle at top right, #2b2218 0%, #14110d 65%);
+  --hero-ink: #f9f5ee;
+  --hero-muted: rgba(249, 245, 238, 0.74);
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* 2. Home Trades: Industrial Navy & Signal Amber */
+body.theme-home_trades {
+  --bg: #f5f7fa;
+  --bg-alt: #e9eef5;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: rgba(15, 23, 42, 0.11);
+  --accent: #ea580c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(234, 88, 12, 0.16);
+  --hero-bg: linear-gradient(135deg, #0b162c 0%, #162647 100%);
+  --hero-ink: #f8fafc;
+  --hero-muted: rgba(248, 250, 252, 0.78);
+  --font-display: "Barlow Condensed", "Space Grotesk", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius: 10px;
+}
+
+/* 3. Auto & Tyre Service: Carbon & Crimson */
+body.theme-auto_service {
+  --bg: #f4f5f7;
+  --bg-alt: #e6e8ec;
+  --surface: #ffffff;
+  --ink: #111317;
+  --muted: #4b5563;
+  --border: rgba(17, 19, 23, 0.12);
+  --accent: #dc2626;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(220, 38, 38, 0.16);
+  --hero-bg: linear-gradient(145deg, #101216 0%, #1f242d 100%);
+  --hero-ink: #f9fafb;
+  --hero-muted: rgba(249, 250, 251, 0.74);
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius: 10px;
+}
+
+/* 4. Medical, Dental & Clinic: Eucalyptus & Clinical Teal */
+body.theme-medical_clinic {
+  --bg: #f6fbf9;
+  --bg-alt: #e7f3ee;
+  --surface: #ffffff;
+  --ink: #0d2b26;
+  --muted: #45635d;
+  --border: rgba(13, 43, 38, 0.11);
+  --accent: #0d9488;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(13, 148, 136, 0.14);
+  --hero-bg: linear-gradient(140deg, #0b3b36 0%, #0f524a 100%);
+  --hero-ink: #f4fbf9;
+  --hero-muted: rgba(244, 251, 249, 0.8);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --radius: 16px;
+}
+
+/* 5. Restaurant, Cafe & Specialty Food: Terracotta & Linen */
+body.theme-food_dining {
+  --bg: #fdf8f2;
+  --bg-alt: #f4eadf;
+  --surface: #ffffff;
+  --ink: #291811;
+  --muted: #6e5245;
+  --border: rgba(41, 24, 17, 0.12);
+  --accent: #c2410c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(194, 65, 12, 0.16);
+  --hero-bg: radial-gradient(circle at top left, #431d12 0%, #24100a 75%);
+  --hero-ink: #fef7ed;
+  --hero-muted: rgba(254, 247, 237, 0.78);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --radius: 14px;
+}
+
+/* 6. Builders, Marble, Interiors & Jewellery: Limestone & Champagne Bronze */
+body.theme-showroom_realty {
+  --bg: #f7f4ee;
+  --bg-alt: #ece6db;
+  --surface: #fffefa;
+  --ink: #1c1917;
+  --muted: #57534e;
+  --border: rgba(28, 25, 23, 0.12);
+  --accent: #a1743c;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(161, 116, 60, 0.16);
+  --hero-bg: linear-gradient(135deg, #1b1917 0%, #2d2721 100%);
+  --hero-ink: #faf7f0;
+  --hero-muted: rgba(250, 247, 240, 0.76);
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --radius: 10px;
+}
+
+/* 7. Hotels, Resorts & Banquet Venues: Royal Indigo & Warm Gold */
+body.theme-hospitality_venue {
+  --bg: #fbf8f1;
+  --bg-alt: #f1eadc;
+  --surface: #ffffff;
+  --ink: #1b1e2b;
+  --muted: #565a6e;
+  --border: rgba(27, 30, 43, 0.12);
+  --accent: #b78428;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(183, 132, 40, 0.16);
+  --hero-bg: linear-gradient(135deg, #16192b 0%, #282c47 100%);
+  --hero-ink: #fbf7ee;
+  --hero-muted: rgba(251, 247, 238, 0.78);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --radius: 14px;
+}
+
+/* 8. Landscaping, Tree Care & Pools: Botanical Forest & Sunlit Stone */
+body.theme-outdoor_landscaping {
+  --bg: #f4f7f2;
+  --bg-alt: #e6ede2;
+  --surface: #ffffff;
+  --ink: #14261c;
+  --muted: #466052;
+  --border: rgba(20, 38, 28, 0.12);
+  --accent: #2f7d4b;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(47, 125, 75, 0.16);
+  --hero-bg: linear-gradient(135deg, #0f2619 0%, #1d422d 100%);
+  --hero-ink: #f4f9f5;
+  --hero-muted: rgba(244, 249, 245, 0.78);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --radius: 14px;
+}
+
+/* 9. Professional Studio & Local Business Fallback: Swiss Slate & Cobalt */
+body.theme-modern_local {
+  --bg: #f8fafc;
+  --bg-alt: #eef2f6;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --border: rgba(15, 23, 42, 0.1);
+  --accent: #2563eb;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(37, 99, 235, 0.14);
+  --hero-bg: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --hero-ink: #f8fafc;
+  --hero-muted: rgba(248, 250, 252, 0.78);
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius: 12px;
+}

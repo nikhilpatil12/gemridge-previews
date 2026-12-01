@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Website Preview</title>
+  <meta name="description" content="Custom website concept preview designed by Gemridge." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/themes.css" />
+</head>
+<body class="theme-modern_local">
+  <div id="previewBanner" class="preview-banner hidden" role="region" aria-label="Preview Notice">
+    <div class="preview-banner-inner">
+      <span class="preview-pill">Concept Preview</span>
+      <span id="previewBannerText" class="preview-banner-text">Prepared for your business by Gemridge</span>
+      <div class="preview-banner-actions">
+        <a id="previewBannerBook" href="#contact" class="preview-banner-cta">Like this look? Reply to launch</a>
+        <button id="previewBannerClose" class="preview-banner-close" type="button" aria-label="Dismiss preview banner">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="appRoot" class="site-shell">
+    <main class="loading-shell">
+      <div class="loading-pulse"></div>
+      <p>Preparing preview…</p>
+    </main>
+  </div>
+
+  <div id="actionModal" class="modal-backdrop hidden" aria-hidden="true">
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" id="modalCloseBtn" class="modal-close" aria-label="Close">&times;</button>
+      <span id="modalEyebrow" class="modal-eyebrow">Quick Request</span>
+      <h3 id="modalTitle" class="modal-title">Book / Request Estimate</h3>
+      <p id="modalSubtitle" class="modal-subtitle"></p>
+      <form id="modalForm" class="modal-form">
+        <div class="field-row">
+          <label for="reqName">Your Name *</label>
+          <input id="reqName" name="name" type="text" required placeholder="Alex Johnson" />
+        </div>
+        <div class="field-grid-2">
+          <div class="field-row">
+            <label for="reqPhone">Phone / WhatsApp *</label>
+            <input id="reqPhone" name="phone" type="tel" required placeholder="(555) 234-5678" />
+          </div>
+          <div class="field-row">
+            <label for="reqService">Service Needed</label>
+            <select id="reqService" name="service"></select>
+          </div>
+        </div>
+        <div class="field-row">
+          <label for="reqNotes">Details or Preferred Time</label>
+          <textarea id="reqNotes" name="notes" rows="3" placeholder="Tell us what you need help with..."></textarea>
+        </div>
+        <button type="submit" id="modalSubmitBtn" class="btn btn-primary btn-block">Send Request</button>
+      </form>
+      <div id="modalConfirmation" class="modal-confirmation hidden">
+        <div class="confirm-check">&#10003;</div>
+        <h4 id="confirmTitle">Interactive Form Demo</h4>
+        <p id="confirmBody"></p>
+        <div id="confirmActions" class="confirm-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/catalog.js"></script>
+  <script src="/js/resolver.js"></script>
+  <script src="/js/renderer.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

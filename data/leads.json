@@ -1,0 +1,1985 @@
+{
+  "generated_at": "2026-12-01 21:42:16 UTC",
+  "count": 198,
+  "leads": {
+    "tha_barber_shop": {
+      "name": "Tha Barber Shop",
+      "template": "barber_salon",
+      "category": "Barbershop",
+      "market": "us_ca",
+      "city": "Columbus",
+      "state": "OH",
+      "phone": "(614) 555-0148"
+    },
+    "bella_plumbing": {
+      "crm_id": 1,
+      "name": "Bella Plumbing",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Powell",
+      "state": "OH",
+      "phone": ""
+    },
+    "archer_sons_landscaping_tree_services": {
+      "crm_id": 2,
+      "name": "Archer & Sons Landscaping & Tree Services",
+      "template": "outdoor_landscaping",
+      "category": "Landscaping & Tree Service",
+      "market": "us_ca",
+      "city": "Columbus",
+      "state": "OH",
+      "phone": ""
+    },
+    "j_f_krizman_landscaping_meadow_beauty_nursery": {
+      "crm_id": 3,
+      "name": "J.F. Krizman Landscaping & Meadow Beauty Nursery",
+      "template": "barber_salon",
+      "category": "Landscaping & Nursery",
+      "market": "us_ca",
+      "city": "Madison",
+      "state": "OH",
+      "phone": ""
+    },
+    "marigold_outdoor_design": {
+      "crm_id": 4,
+      "name": "Marigold Outdoor Design",
+      "template": "outdoor_landscaping",
+      "category": "Landscaping & Concrete Design",
+      "market": "us_ca",
+      "city": "Southfield",
+      "state": "MI",
+      "phone": ""
+    },
+    "a_a_pool_services": {
+      "crm_id": 5,
+      "name": "A&A Pool Services",
+      "template": "outdoor_landscaping",
+      "category": "Pool Cleaning & Maintenance",
+      "market": "us_ca",
+      "city": "Gilbert",
+      "state": "AZ",
+      "phone": ""
+    },
+    "two_guys_two_trucks_moving": {
+      "crm_id": 6,
+      "name": "Two Guys, Two Trucks Moving",
+      "template": "home_trades",
+      "category": "Moving & Hauling",
+      "market": "us_ca",
+      "city": "Iowa City",
+      "state": "IA",
+      "phone": ""
+    },
+    "lock_wizard_locksmith_service": {
+      "crm_id": 7,
+      "name": "Lock Wizard Locksmith Service",
+      "template": "home_trades",
+      "category": "Locksmith",
+      "market": "us_ca",
+      "city": "Parma",
+      "state": "OH",
+      "phone": ""
+    },
+    "rbr_earthworks": {
+      "crm_id": 8,
+      "name": "RBR Earthworks",
+      "template": "home_trades",
+      "category": "Excavation & Demolition",
+      "market": "us_ca",
+      "city": "Dallas",
+      "state": "PA",
+      "phone": ""
+    },
+    "la_iguana_taco_shop": {
+      "crm_id": 9,
+      "name": "La Iguana Taco Shop",
+      "template": "food_dining",
+      "category": "Restaurant",
+      "market": "us_ca",
+      "city": "Navarre",
+      "state": "FL",
+      "phone": ""
+    },
+    "michael_auman_cpa": {
+      "crm_id": 10,
+      "name": "Michael Auman CPA",
+      "template": "modern_local",
+      "category": "Accounting & CPA",
+      "market": "us_ca",
+      "city": "Marion",
+      "state": "IL",
+      "phone": ""
+    },
+    "new_canadian_drain_plumbing_ltd": {
+      "crm_id": 101,
+      "name": "New Canadian Drain & Plumbing Ltd",
+      "template": "home_trades",
+      "category": "Plumbing & Drains",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "dunrite_roofing_ltd": {
+      "crm_id": 102,
+      "name": "Dunrite Roofing Ltd.",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "Cold Lake",
+      "state": "AB",
+      "phone": ""
+    },
+    "deck_heads_contracting": {
+      "crm_id": 103,
+      "name": "Deck Heads Contracting",
+      "template": "food_dining",
+      "category": "Construction & Remodeling",
+      "market": "us_ca",
+      "city": "Elgin",
+      "state": "ON",
+      "phone": ""
+    },
+    "jebsen_auto_repair_ltd": {
+      "crm_id": 104,
+      "name": "Jebsen Auto Repair Ltd.",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "stonewall_chiropractic_centre": {
+      "crm_id": 105,
+      "name": "Stonewall Chiropractic Centre",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Stonewall",
+      "state": "MB",
+      "phone": ""
+    },
+    "sams_roofing_waterproofing": {
+      "crm_id": 106,
+      "name": "Sam's Roofing & Waterproofing",
+      "template": "home_trades",
+      "category": "Roofing & Waterproofing",
+      "market": "us_ca",
+      "city": "Ottawa",
+      "state": "ON",
+      "phone": ""
+    },
+    "jdexoticroofing_ltd": {
+      "crm_id": 107,
+      "name": "JDExoticRoofing LTD",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "Lacombe County",
+      "state": "AB",
+      "phone": ""
+    },
+    "pro_found_roofing": {
+      "crm_id": 108,
+      "name": "Pro.Found Roofing",
+      "template": "home_trades",
+      "category": "Roofing & Exteriors",
+      "market": "us_ca",
+      "city": "Welland",
+      "state": "ON",
+      "phone": ""
+    },
+    "mrh_plumbing": {
+      "crm_id": 109,
+      "name": "MRH Plumbing",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Lombardy",
+      "state": "ON",
+      "phone": ""
+    },
+    "chase_plumbing_inc": {
+      "crm_id": 110,
+      "name": "Chase Plumbing Inc.",
+      "template": "auto_service",
+      "category": "Plumbing & Mechanical",
+      "market": "us_ca",
+      "city": "Caledon",
+      "state": "ON",
+      "phone": ""
+    },
+    "morgan_plumbing_ltd": {
+      "crm_id": 111,
+      "name": "Morgan Plumbing Ltd.",
+      "template": "home_trades",
+      "category": "Plumbing & Drain Cleaning",
+      "market": "us_ca",
+      "city": "Claremont",
+      "state": "ON",
+      "phone": ""
+    },
+    "zebi_refrigeration_air_conditioning_inc": {
+      "crm_id": 112,
+      "name": "Zebi Refrigeration & Air Conditioning Inc.",
+      "template": "home_trades",
+      "category": "HVAC",
+      "market": "us_ca",
+      "city": "Mississauga",
+      "state": "ON",
+      "phone": ""
+    },
+    "witherwoode_mechanical": {
+      "crm_id": 113,
+      "name": "Witherwoode Mechanical",
+      "template": "auto_service",
+      "category": "HVAC & Mechanical",
+      "market": "us_ca",
+      "city": "Langford",
+      "state": "BC",
+      "phone": ""
+    },
+    "gillco_electrical_services": {
+      "crm_id": 114,
+      "name": "Gillco Electrical Services",
+      "template": "home_trades",
+      "category": "Electrical Contractor",
+      "market": "us_ca",
+      "city": "Edmonton",
+      "state": "AB",
+      "phone": ""
+    },
+    "truphaze_electric": {
+      "crm_id": 115,
+      "name": "TruPhaze Electric",
+      "template": "home_trades",
+      "category": "Electrical Contractor",
+      "market": "us_ca",
+      "city": "Vancouver",
+      "state": "BC",
+      "phone": ""
+    },
+    "ez_reno_kitchen": {
+      "crm_id": 116,
+      "name": "EZ Reno & Kitchen",
+      "template": "food_dining",
+      "category": "Kitchen & Home Remodeling",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "kenney_contracting": {
+      "crm_id": 117,
+      "name": "Kenney Contracting",
+      "template": "home_trades",
+      "category": "General Contracting & Plumbing",
+      "market": "us_ca",
+      "city": "Barrie",
+      "state": "ON",
+      "phone": ""
+    },
+    "collins_electric_plumbing": {
+      "crm_id": 118,
+      "name": "Collins Electric & Plumbing",
+      "template": "home_trades",
+      "category": "Electrical & Plumbing",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "deebos_construction_inc": {
+      "crm_id": 119,
+      "name": "Deebos Construction Inc.",
+      "template": "home_trades",
+      "category": "Home Renovations & Plumbing",
+      "market": "us_ca",
+      "city": "Thornhill",
+      "state": "ON",
+      "phone": ""
+    },
+    "universe_roofing_ltd": {
+      "crm_id": 120,
+      "name": "Universe Roofing Ltd.",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "Etobicoke",
+      "state": "ON",
+      "phone": ""
+    },
+    "roofing_with_hart_ltd": {
+      "crm_id": 121,
+      "name": "Roofing with Hart Ltd.",
+      "template": "home_trades",
+      "category": "Roofing & Eavestrough",
+      "market": "us_ca",
+      "city": "Oshawa",
+      "state": "ON",
+      "phone": ""
+    },
+    "lucky_p_parking_lot_maintenance": {
+      "crm_id": 122,
+      "name": "Lucky P Parking Lot Maintenance",
+      "template": "home_trades",
+      "category": "Paving & Roofing",
+      "market": "us_ca",
+      "city": "Hamilton",
+      "state": "ON",
+      "phone": ""
+    },
+    "agm_construction_demolitions_ltd": {
+      "crm_id": 123,
+      "name": "AGM Construction & Demolitions LTD",
+      "template": "home_trades",
+      "category": "Roofing & Hardscaping",
+      "market": "us_ca",
+      "city": "Tottenham",
+      "state": "ON",
+      "phone": ""
+    },
+    "lvx_renovations": {
+      "crm_id": 124,
+      "name": "Lvx Renovations",
+      "template": "outdoor_landscaping",
+      "category": "Renovations & Landscaping",
+      "market": "us_ca",
+      "city": "Brockville",
+      "state": "ON",
+      "phone": ""
+    },
+    "built_by_prolific_ltd": {
+      "crm_id": 125,
+      "name": "Built By Prolific Ltd.",
+      "template": "home_trades",
+      "category": "Home Renovations",
+      "market": "us_ca",
+      "city": "Langdon",
+      "state": "AB",
+      "phone": ""
+    },
+    "hemlock_finishing_carpentry_ltd": {
+      "crm_id": 126,
+      "name": "Hemlock Finishing & Carpentry Ltd.",
+      "template": "home_trades",
+      "category": "Carpentry & Renovations",
+      "market": "us_ca",
+      "city": "Surrey",
+      "state": "BC",
+      "phone": ""
+    },
+    "chris_michael_tile": {
+      "crm_id": 127,
+      "name": "Chris Michael Tile",
+      "template": "showroom_realty",
+      "category": "Bathroom Remodels & Tile",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "bba_design_studio_inc": {
+      "crm_id": 128,
+      "name": "BBA Design Studio Inc.",
+      "template": "showroom_realty",
+      "category": "Architecture & Renovations",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "maximum_auto_center_inc": {
+      "crm_id": 129,
+      "name": "Maximum Auto Center Inc",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Fort Erie",
+      "state": "ON",
+      "phone": ""
+    },
+    "lux_auto_collective": {
+      "crm_id": 130,
+      "name": "Lux Auto Collective",
+      "template": "auto_service",
+      "category": "Auto Detailing & Services",
+      "market": "us_ca",
+      "city": "Pickering",
+      "state": "ON",
+      "phone": ""
+    },
+    "sommer_towing_recovery": {
+      "crm_id": 131,
+      "name": "Sommer Towing & Recovery",
+      "template": "auto_service",
+      "category": "Towing & Recovery",
+      "market": "us_ca",
+      "city": "Stony Plain",
+      "state": "AB",
+      "phone": ""
+    },
+    "t_s_auto_service_ltd": {
+      "crm_id": 132,
+      "name": "T.S. Auto Service Ltd.",
+      "template": "auto_service",
+      "category": "Auto & Collision Repair",
+      "market": "us_ca",
+      "city": "Winnipeg",
+      "state": "MB",
+      "phone": ""
+    },
+    "smittys_excavating_and_outdoor_services_llc": {
+      "crm_id": 133,
+      "name": "Smitty's Excavating and Outdoor Services LLC",
+      "template": "outdoor_landscaping",
+      "category": "Excavation & Plumbing",
+      "market": "us_ca",
+      "city": "Brunswick",
+      "state": "OH",
+      "phone": ""
+    },
+    "the_pipenado_llc": {
+      "crm_id": 134,
+      "name": "The PipeNado LLC",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Youngstown",
+      "state": "OH",
+      "phone": ""
+    },
+    "anj_repair_and_remodel": {
+      "crm_id": 135,
+      "name": "ANJ Repair and Remodel",
+      "template": "food_dining",
+      "category": "Plumbing & Remodeling",
+      "market": "us_ca",
+      "city": "Phoenix",
+      "state": "AZ",
+      "phone": ""
+    },
+    "purebreeze_heating_cooling_llc": {
+      "crm_id": 136,
+      "name": "PureBreeze Heating & Cooling LLC",
+      "template": "home_trades",
+      "category": "HVAC",
+      "market": "us_ca",
+      "city": "Brooklyn",
+      "state": "NY",
+      "phone": ""
+    },
+    "desert_climate_mechanical": {
+      "crm_id": 137,
+      "name": "Desert Climate Mechanical",
+      "template": "auto_service",
+      "category": "HVAC",
+      "market": "us_ca",
+      "city": "Mesa",
+      "state": "AZ",
+      "phone": ""
+    },
+    "axis_roofing_inc": {
+      "crm_id": 138,
+      "name": "Axis Roofing Inc.",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "Houston",
+      "state": "TX",
+      "phone": ""
+    },
+    "js_plumbing": {
+      "crm_id": 139,
+      "name": "JS Plumbing",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Moreno Valley",
+      "state": "CA",
+      "phone": ""
+    },
+    "columbus_plumbing_company": {
+      "crm_id": 140,
+      "name": "Columbus Plumbing Company",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Columbus",
+      "state": "OH",
+      "phone": ""
+    },
+    "anubis_power_and_electric_llc": {
+      "crm_id": 141,
+      "name": "Anubis Power and Electric LLC",
+      "template": "home_trades",
+      "category": "Electrical Contractor",
+      "market": "us_ca",
+      "city": "Schertz",
+      "state": "TX",
+      "phone": ""
+    },
+    "zamora_plumbing_llc": {
+      "crm_id": 142,
+      "name": "Zamora Plumbing, LLC",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "San Antonio",
+      "state": "TX",
+      "phone": ""
+    },
+    "au_electric_llc": {
+      "crm_id": 143,
+      "name": "AU Electric LLC",
+      "template": "home_trades",
+      "category": "Electrical Contractor",
+      "market": "us_ca",
+      "city": "Billings",
+      "state": "MT",
+      "phone": ""
+    },
+    "personal_touch_contracting": {
+      "crm_id": 144,
+      "name": "Personal Touch Contracting",
+      "template": "food_dining",
+      "category": "Remodeling Contractor",
+      "market": "us_ca",
+      "city": "Apopka",
+      "state": "FL",
+      "phone": ""
+    },
+    "jj_son_remodeling_service": {
+      "crm_id": 145,
+      "name": "JJ & Son Remodeling Service",
+      "template": "food_dining",
+      "category": "Construction & Remodeling",
+      "market": "us_ca",
+      "city": "Houston",
+      "state": "TX",
+      "phone": ""
+    },
+    "one_choice_remodeling": {
+      "crm_id": 146,
+      "name": "One Choice Remodeling",
+      "template": "food_dining",
+      "category": "Home Remodeling",
+      "market": "us_ca",
+      "city": "Athens",
+      "state": "TX",
+      "phone": ""
+    },
+    "concrete_contractors_of_st_louis": {
+      "crm_id": 147,
+      "name": "Concrete Contractors Of St. Louis",
+      "template": "home_trades",
+      "category": "Concrete & Driveways",
+      "market": "us_ca",
+      "city": "St. Louis",
+      "state": "MO",
+      "phone": ""
+    },
+    "mt_custom_concrete": {
+      "crm_id": 148,
+      "name": "MT Custom Concrete",
+      "template": "modern_local",
+      "category": "Concrete & Epoxy Flooring",
+      "market": "us_ca",
+      "city": "Edmond",
+      "state": "OK",
+      "phone": ""
+    },
+    "kat_enterprises_usa_llc": {
+      "crm_id": 149,
+      "name": "Kat Enterprises USA, LLC",
+      "template": "home_trades",
+      "category": "General Contractor",
+      "market": "us_ca",
+      "city": "Statesboro",
+      "state": "GA",
+      "phone": ""
+    },
+    "lr_concrete": {
+      "crm_id": 150,
+      "name": "LR Concrete",
+      "template": "home_trades",
+      "category": "Concrete Contractor",
+      "market": "us_ca",
+      "city": "Des Moines",
+      "state": "IA",
+      "phone": ""
+    },
+    "home_remodeling_pueblo": {
+      "crm_id": 151,
+      "name": "Home Remodeling Pueblo",
+      "template": "food_dining",
+      "category": "Home Renovation",
+      "market": "us_ca",
+      "city": "Pueblo",
+      "state": "CO",
+      "phone": ""
+    },
+    "equity_builders_roofing_remodeling": {
+      "crm_id": 152,
+      "name": "Equity Builders Roofing & Remodeling",
+      "template": "showroom_realty",
+      "category": "Roofing & Remodeling",
+      "market": "us_ca",
+      "city": "Bloomington",
+      "state": "IN",
+      "phone": ""
+    },
+    "rosemary_dental_spa": {
+      "crm_id": 153,
+      "name": "Rosemary Dental Spa",
+      "template": "barber_salon",
+      "category": "Dental & Med Spa",
+      "market": "us_ca",
+      "city": "Albuquerque",
+      "state": "NM",
+      "phone": ""
+    },
+    "verdugo_hills_dental_group": {
+      "crm_id": 154,
+      "name": "Verdugo Hills Dental Group",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "us_ca",
+      "city": "Glendale",
+      "state": "CA",
+      "phone": ""
+    },
+    "ellis_dental": {
+      "crm_id": 155,
+      "name": "Ellis Dental",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "us_ca",
+      "city": "Fort Worth",
+      "state": "TX",
+      "phone": ""
+    },
+    "max_dental_care": {
+      "crm_id": 156,
+      "name": "Max Dental Care",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "us_ca",
+      "city": "Fort Worth",
+      "state": "TX",
+      "phone": ""
+    },
+    "smiles_divine_dental": {
+      "crm_id": 157,
+      "name": "Smiles Divine Dental",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "us_ca",
+      "city": "Sun City",
+      "state": "AZ",
+      "phone": ""
+    },
+    "yg_dental_smile": {
+      "crm_id": 158,
+      "name": "YG Dental Smile",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "us_ca",
+      "city": "Miami",
+      "state": "FL",
+      "phone": ""
+    },
+    "gentle_chiropractic_salt_lake": {
+      "crm_id": 159,
+      "name": "Gentle Chiropractic Salt Lake",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "phone": ""
+    },
+    "herfert_chiropractic_clinic": {
+      "crm_id": 160,
+      "name": "Herfert Chiropractic Clinic",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Eastpointe",
+      "state": "MI",
+      "phone": ""
+    },
+    "dr_thomas_wong_chiropractic": {
+      "crm_id": 161,
+      "name": "Dr. Thomas Wong Chiropractic",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Torrance",
+      "state": "CA",
+      "phone": ""
+    },
+    "east_coast_chiropractic": {
+      "crm_id": 162,
+      "name": "East Coast Chiropractic",
+      "template": "medical_clinic",
+      "category": "Chiropractic & Acupuncture",
+      "market": "us_ca",
+      "city": "Rochester",
+      "state": "NH",
+      "phone": ""
+    },
+    "the_chiropractor": {
+      "crm_id": 163,
+      "name": "THE Chiropractor",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "San Marcos",
+      "state": "TX",
+      "phone": ""
+    },
+    "chiro_one_sports_spine_center": {
+      "crm_id": 164,
+      "name": "Chiro One Sports & Spine Center",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Dearborn",
+      "state": "MI",
+      "phone": ""
+    },
+    "back_to_health_chiropractic": {
+      "crm_id": 165,
+      "name": "Back To Health Chiropractic",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "San Antonio",
+      "state": "TX",
+      "phone": ""
+    },
+    "atlas_family_chiropractic": {
+      "crm_id": 166,
+      "name": "Atlas Family Chiropractic",
+      "template": "medical_clinic",
+      "category": "Chiropractic Clinic",
+      "market": "us_ca",
+      "city": "Watsonville",
+      "state": "CA",
+      "phone": ""
+    },
+    "shoemaker_auto_repair_llc": {
+      "crm_id": 167,
+      "name": "Shoemaker Auto Repair LLC",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Bainbridge",
+      "state": "IN",
+      "phone": ""
+    },
+    "manuels_auto_repair": {
+      "crm_id": 168,
+      "name": "Manuel's Auto Repair",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Fredericksburg",
+      "state": "VA",
+      "phone": ""
+    },
+    "zaragoza_auto_repair": {
+      "crm_id": 169,
+      "name": "Zaragoza Auto Repair",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Mesquite",
+      "state": "TX",
+      "phone": ""
+    },
+    "s_m_c_auto_works": {
+      "crm_id": 170,
+      "name": "S.M.C Auto Works",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Portland",
+      "state": "OR",
+      "phone": ""
+    },
+    "mr_all_pro_auto_repair": {
+      "crm_id": 171,
+      "name": "MR All Pro Auto Repair",
+      "template": "auto_service",
+      "category": "Auto Repair",
+      "market": "us_ca",
+      "city": "Simi Valley",
+      "state": "CA",
+      "phone": ""
+    },
+    "all_wayz_towing_inc": {
+      "crm_id": 172,
+      "name": "All Wayz Towing Inc",
+      "template": "auto_service",
+      "category": "Towing Service",
+      "market": "us_ca",
+      "city": "Deland",
+      "state": "FL",
+      "phone": ""
+    },
+    "stga_towing_services_llc": {
+      "crm_id": 173,
+      "name": "STGA Towing & Services LLC",
+      "template": "auto_service",
+      "category": "Towing Service",
+      "market": "us_ca",
+      "city": "Haines City",
+      "state": "FL",
+      "phone": ""
+    },
+    "total_package_truck_trailer_repair": {
+      "crm_id": 174,
+      "name": "Total Package Truck & Trailer Repair",
+      "template": "auto_service",
+      "category": "Diesel & Truck Mechanic",
+      "market": "us_ca",
+      "city": "Chunky",
+      "state": "MS",
+      "phone": ""
+    },
+    "dockery_diesel_performance": {
+      "crm_id": 175,
+      "name": "Dockery Diesel Performance",
+      "template": "auto_service",
+      "category": "Diesel Mechanic",
+      "market": "us_ca",
+      "city": "Hartville",
+      "state": "OH",
+      "phone": ""
+    },
+    "di_sel_proud_katy": {
+      "crm_id": 176,
+      "name": "Diésel Proud Katy",
+      "template": "auto_service",
+      "category": "Diesel & Auto Repair",
+      "market": "us_ca",
+      "city": "Katy",
+      "state": "TX",
+      "phone": ""
+    },
+    "brocks_collision_center": {
+      "crm_id": 177,
+      "name": "Brock's Collision Center",
+      "template": "auto_service",
+      "category": "Collision & Auto Body",
+      "market": "us_ca",
+      "city": "Warwick",
+      "state": "RI",
+      "phone": ""
+    },
+    "auto_king_collision_center": {
+      "crm_id": 178,
+      "name": "Auto King Collision Center",
+      "template": "auto_service",
+      "category": "Collision & Auto Body",
+      "market": "us_ca",
+      "city": "Los Angeles",
+      "state": "CA",
+      "phone": ""
+    },
+    "paul_and_kristen_llc": {
+      "crm_id": 179,
+      "name": "Paul And Kristen LLC",
+      "template": "home_trades",
+      "category": "Moving Company",
+      "market": "us_ca",
+      "city": "Castle Rock",
+      "state": "CO",
+      "phone": ""
+    },
+    "bakers_maple_syrup": {
+      "crm_id": 180,
+      "name": "Baker's Maple Syrup",
+      "template": "food_dining",
+      "category": "Specialty Food / Farm",
+      "market": "us_ca",
+      "city": "Shirley",
+      "state": "ME",
+      "phone": ""
+    },
+    "small_business_bookkeeping_solutions": {
+      "crm_id": 181,
+      "name": "Small Business Bookkeeping Solutions",
+      "template": "modern_local",
+      "category": "Bookkeeping & Tax",
+      "market": "us_ca",
+      "city": "Chula Vista",
+      "state": "CA",
+      "phone": ""
+    },
+    "ap_architects_llc": {
+      "crm_id": 182,
+      "name": "AP Architects LLC",
+      "template": "showroom_realty",
+      "category": "Architecture Firm",
+      "market": "us_ca",
+      "city": "San Antonio",
+      "state": "TX",
+      "phone": ""
+    },
+    "jocko_construction": {
+      "crm_id": 183,
+      "name": "Jocko Construction",
+      "template": "food_dining",
+      "category": "Construction & Remodeling",
+      "market": "us_ca",
+      "city": "Colleyville",
+      "state": "TX",
+      "phone": ""
+    },
+    "visible_impressions_hair_studio": {
+      "crm_id": 184,
+      "name": "Visible Impressions Hair Studio",
+      "template": "barber_salon",
+      "category": "Hair Salon",
+      "market": "us_ca",
+      "city": "Brownsville",
+      "state": "TX",
+      "phone": ""
+    },
+    "hair_by_tiffany_tx": {
+      "crm_id": 185,
+      "name": "Hair By Tiffany TX",
+      "template": "barber_salon",
+      "category": "Hair Salon",
+      "market": "us_ca",
+      "city": "Georgetown",
+      "state": "TX",
+      "phone": ""
+    },
+    "js_deli": {
+      "crm_id": 186,
+      "name": "J's Deli",
+      "template": "food_dining",
+      "category": "Deli & Sandwich Shop",
+      "market": "us_ca",
+      "city": "Alice",
+      "state": "TX",
+      "phone": ""
+    },
+    "la_grange_laundromat_washateria": {
+      "crm_id": 187,
+      "name": "La Grange Laundromat & Washateria",
+      "template": "modern_local",
+      "category": "Laundromat",
+      "market": "us_ca",
+      "city": "La Grange",
+      "state": "TX",
+      "phone": ""
+    },
+    "the_barber_company": {
+      "crm_id": 188,
+      "name": "The Barber Company",
+      "template": "barber_salon",
+      "category": "Barbershop",
+      "market": "us_ca",
+      "city": "Plant City",
+      "state": "FL",
+      "phone": ""
+    },
+    "nicole_boutique": {
+      "crm_id": 189,
+      "name": "Nicole Boutique",
+      "template": "modern_local",
+      "category": "Women's Fashion Boutique",
+      "market": "us_ca",
+      "city": "Belleair Bluffs",
+      "state": "FL",
+      "phone": ""
+    },
+    "maxs_cakes": {
+      "crm_id": 190,
+      "name": "Max's Cakes",
+      "template": "food_dining",
+      "category": "Custom Bakery",
+      "market": "us_ca",
+      "city": "San Francisco Bay Area",
+      "state": "CA",
+      "phone": ""
+    },
+    "svt_logistics_inc": {
+      "crm_id": 191,
+      "name": "SVT Logistics, Inc.",
+      "template": "modern_local",
+      "category": "Transport & Trucking",
+      "market": "us_ca",
+      "city": "Acampo",
+      "state": "CA",
+      "phone": ""
+    },
+    "ramirez_plumbing_inc": {
+      "crm_id": 192,
+      "name": "Ramirez Plumbing Inc.",
+      "template": "home_trades",
+      "category": "Plumbing",
+      "market": "us_ca",
+      "city": "Sand City",
+      "state": "CA",
+      "phone": ""
+    },
+    "bella_bloom_florals": {
+      "crm_id": 193,
+      "name": "Bella Bloom Florals",
+      "template": "modern_local",
+      "category": "Event Florist",
+      "market": "us_ca",
+      "city": "Sherwood",
+      "state": "OR",
+      "phone": ""
+    },
+    "fil_am_food_gifts": {
+      "crm_id": 194,
+      "name": "Fil-Am Food & Gifts",
+      "template": "food_dining",
+      "category": "Specialty Grocery",
+      "market": "us_ca",
+      "city": "Shoreline",
+      "state": "WA",
+      "phone": ""
+    },
+    "aliya_lavaland": {
+      "crm_id": 195,
+      "name": "Aliya Lavaland",
+      "template": "food_dining",
+      "category": "Dessert & Pastry Shop",
+      "market": "us_ca",
+      "city": "Monterey Park",
+      "state": "CA",
+      "phone": ""
+    },
+    "quail_run_flower_farm": {
+      "crm_id": 196,
+      "name": "Quail Run Flower Farm",
+      "template": "food_dining",
+      "category": "Flower Farm",
+      "market": "us_ca",
+      "city": "Wilton",
+      "state": "CA",
+      "phone": ""
+    },
+    "arisan_tea_coffee_house": {
+      "crm_id": 197,
+      "name": "Arisan Tea & Coffee House",
+      "template": "food_dining",
+      "category": "Cafe & Tea House",
+      "market": "us_ca",
+      "city": "San Jose",
+      "state": "CA",
+      "phone": ""
+    },
+    "vea_co": {
+      "crm_id": 198,
+      "name": "Vea & Co.",
+      "template": "barber_salon",
+      "category": "Hair Salon",
+      "market": "us_ca",
+      "city": "Happy Valley",
+      "state": "OR",
+      "phone": ""
+    },
+    "bread_and_bunny": {
+      "crm_id": 199,
+      "name": "Bread and Bunny",
+      "template": "food_dining",
+      "category": "Food Cart / Eatery",
+      "market": "us_ca",
+      "city": "Bend",
+      "state": "OR",
+      "phone": ""
+    },
+    "bahlie_ethiopian_food": {
+      "crm_id": 200,
+      "name": "Bahlie Ethiopian Food",
+      "template": "food_dining",
+      "category": "Restaurant & Catering",
+      "market": "us_ca",
+      "city": "Rochester",
+      "state": "NY",
+      "phone": ""
+    },
+    "arc_de_triomphe_bike_skate_shop": {
+      "crm_id": 201,
+      "name": "Arc De Triomphe Bike & Skate Shop",
+      "template": "modern_local",
+      "category": "Bike & Skate Shop",
+      "market": "us_ca",
+      "city": "Queens",
+      "state": "NY",
+      "phone": ""
+    },
+    "naccaratos_trees_and_wreaths": {
+      "crm_id": 202,
+      "name": "Naccarato's Trees and Wreaths",
+      "template": "showroom_realty",
+      "category": "Tree Farm & Holiday Decor",
+      "market": "us_ca",
+      "city": "Kingsbury",
+      "state": "NY",
+      "phone": ""
+    },
+    "j_suan_pattern_inc": {
+      "crm_id": 203,
+      "name": "J Suan Pattern Inc.",
+      "template": "modern_local",
+      "category": "Apparel Pattern Studio",
+      "market": "us_ca",
+      "city": "New York",
+      "state": "NY",
+      "phone": ""
+    },
+    "dgs_business_solutions": {
+      "crm_id": 204,
+      "name": "DGS Business Solutions",
+      "template": "modern_local",
+      "category": "Tax & Business Services",
+      "market": "us_ca",
+      "city": "Fair Lawn",
+      "state": "NJ",
+      "phone": ""
+    },
+    "jio_landscaping_construction_llc": {
+      "crm_id": 205,
+      "name": "JIO Landscaping & Construction LLC",
+      "template": "outdoor_landscaping",
+      "category": "Landscaping & Construction",
+      "market": "us_ca",
+      "city": "West Orange",
+      "state": "NJ",
+      "phone": ""
+    },
+    "kr_tax_accounting_llc": {
+      "crm_id": 206,
+      "name": "KR Tax Accounting LLC",
+      "template": "modern_local",
+      "category": "Tax & Notary Services",
+      "market": "us_ca",
+      "city": "Lindenwold",
+      "state": "NJ",
+      "phone": ""
+    },
+    "affordable_lawn_care_solutions": {
+      "crm_id": 207,
+      "name": "Affordable Lawn Care Solutions",
+      "template": "outdoor_landscaping",
+      "category": "Landscaping & Hardscaping",
+      "market": "us_ca",
+      "city": "Gettysburg",
+      "state": "PA",
+      "phone": ""
+    },
+    "abstract_henna": {
+      "crm_id": 208,
+      "name": "Abstract Henna",
+      "template": "barber_salon",
+      "category": "Henna & Body Art",
+      "market": "us_ca",
+      "city": "Douglasville",
+      "state": "GA",
+      "phone": ""
+    },
+    "georgia_bbq_catering": {
+      "crm_id": 209,
+      "name": "Georgia BBQ & Catering",
+      "template": "food_dining",
+      "category": "BBQ & Catering",
+      "market": "us_ca",
+      "city": "Winder",
+      "state": "GA",
+      "phone": ""
+    },
+    "ally_kat_klaws": {
+      "crm_id": 210,
+      "name": "Ally Kat Klaws",
+      "template": "barber_salon",
+      "category": "Nail Salon",
+      "market": "us_ca",
+      "city": "Fitzgerald",
+      "state": "GA",
+      "phone": ""
+    },
+    "modern_mane_salon": {
+      "crm_id": 211,
+      "name": "Modern Mane Salon",
+      "template": "barber_salon",
+      "category": "Hair Salon",
+      "market": "us_ca",
+      "city": "Roswell",
+      "state": "GA",
+      "phone": ""
+    },
+    "arch_angel_cosmetic_tattoo": {
+      "crm_id": 212,
+      "name": "Arch Angel Cosmetic Tattoo",
+      "template": "barber_salon",
+      "category": "Cosmetic Tattoo Studio",
+      "market": "us_ca",
+      "city": "Cornelius",
+      "state": "NC",
+      "phone": ""
+    },
+    "lela_arruza_arts": {
+      "crm_id": 213,
+      "name": "Lela Arruza Arts",
+      "template": "modern_local",
+      "category": "Art & Custom Commissions",
+      "market": "us_ca",
+      "city": "Boone",
+      "state": "NC",
+      "phone": ""
+    },
+    "little_luxury_weddings": {
+      "crm_id": 214,
+      "name": "Little Luxury Weddings",
+      "template": "modern_local",
+      "category": "Wedding Planning",
+      "market": "us_ca",
+      "city": "Chattanooga",
+      "state": "TN",
+      "phone": ""
+    },
+    "tab_at_ballistics_barber_shop": {
+      "crm_id": 215,
+      "name": "Tab at Ballistics Barber Shop",
+      "template": "barber_salon",
+      "category": "Barbershop",
+      "market": "us_ca",
+      "city": "Jackson",
+      "state": "TN",
+      "phone": ""
+    },
+    "american_brick_landscaping_llc": {
+      "crm_id": 216,
+      "name": "American Brick & Landscaping LLC",
+      "template": "showroom_realty",
+      "category": "Masonry & Landscaping",
+      "market": "us_ca",
+      "city": "Northwest Suburbs",
+      "state": "IL",
+      "phone": ""
+    },
+    "start_quality_home_inc": {
+      "crm_id": 217,
+      "name": "Start Quality Home Inc",
+      "template": "home_trades",
+      "category": "Roofing & Siding",
+      "market": "us_ca",
+      "city": "Elgin",
+      "state": "IL",
+      "phone": ""
+    },
+    "routine_clean": {
+      "crm_id": 218,
+      "name": "Routine Clean",
+      "template": "home_trades",
+      "category": "Residential & Commercial Cleaning",
+      "market": "us_ca",
+      "city": "Bloomington",
+      "state": "IL",
+      "phone": ""
+    },
+    "eddies_painting": {
+      "crm_id": 219,
+      "name": "Eddie's Painting",
+      "template": "home_trades",
+      "category": "Residential Painting",
+      "market": "us_ca",
+      "city": "Bartlett",
+      "state": "IL",
+      "phone": ""
+    },
+    "hintzs_lawn_landscaping_llc": {
+      "crm_id": 220,
+      "name": "Hintz's Lawn & Landscaping LLC",
+      "template": "outdoor_landscaping",
+      "category": "Lawn Care & Landscaping",
+      "market": "us_ca",
+      "city": "Neenah",
+      "state": "WI",
+      "phone": ""
+    },
+    "campbell_bros_construction": {
+      "crm_id": 221,
+      "name": "Campbell Bros. Construction",
+      "template": "food_dining",
+      "category": "Home Building & Remodeling",
+      "market": "us_ca",
+      "city": "Eagle River",
+      "state": "WI",
+      "phone": ""
+    },
+    "herbe_landscaping_services_llc": {
+      "crm_id": 222,
+      "name": "Herbe Landscaping Services LLC",
+      "template": "outdoor_landscaping",
+      "category": "Landscaping",
+      "market": "us_ca",
+      "city": "Milwaukee",
+      "state": "WI",
+      "phone": ""
+    },
+    "reb_construction_services_llc": {
+      "crm_id": 223,
+      "name": "REB Construction Services, LLC",
+      "template": "showroom_realty",
+      "category": "Tile & Home Renovation",
+      "market": "us_ca",
+      "city": "St. Paul",
+      "state": "MN",
+      "phone": ""
+    },
+    "metro_outdoor_services_minnesota": {
+      "crm_id": 224,
+      "name": "Metro Outdoor Services Minnesota",
+      "template": "outdoor_landscaping",
+      "category": "Outdoor Maintenance",
+      "market": "us_ca",
+      "city": "Prior Lake",
+      "state": "MN",
+      "phone": ""
+    },
+    "colorado_fencing_services": {
+      "crm_id": 225,
+      "name": "Colorado Fencing Services",
+      "template": "outdoor_landscaping",
+      "category": "Fencing Contractor",
+      "market": "us_ca",
+      "city": "Northern Colorado",
+      "state": "CO",
+      "phone": ""
+    },
+    "colorado_healthy_body": {
+      "crm_id": 226,
+      "name": "Colorado Healthy Body",
+      "template": "medical_clinic",
+      "category": "Massage & Wellness",
+      "market": "us_ca",
+      "city": "Littleton",
+      "state": "CO",
+      "phone": ""
+    },
+    "the_handyman_lady": {
+      "crm_id": 227,
+      "name": "The Handyman Lady",
+      "template": "home_trades",
+      "category": "Handyman & Home Repair",
+      "market": "us_ca",
+      "city": "South Jordan",
+      "state": "UT",
+      "phone": ""
+    },
+    "apollo_roofing_company": {
+      "crm_id": 228,
+      "name": "Apollo Roofing Company",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "San Rafael",
+      "state": "CA",
+      "phone": ""
+    },
+    "we_are_the_world_painting_and_cleaning_services": {
+      "crm_id": 229,
+      "name": "We Are The World Painting and Cleaning Services",
+      "template": "home_trades",
+      "category": "Painting & Cleaning",
+      "market": "us_ca",
+      "city": "Boston",
+      "state": "MA",
+      "phone": ""
+    },
+    "fresh_painting_company": {
+      "crm_id": 230,
+      "name": "Fresh Painting Company",
+      "template": "home_trades",
+      "category": "Painting",
+      "market": "us_ca",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "phone": ""
+    },
+    "traditional_roofing_company": {
+      "crm_id": 231,
+      "name": "Traditional Roofing Company",
+      "template": "home_trades",
+      "category": "Roofing",
+      "market": "us_ca",
+      "city": "St. George",
+      "state": "UT",
+      "phone": ""
+    },
+    "jack_powell_tree_service": {
+      "crm_id": 232,
+      "name": "Jack Powell Tree Service",
+      "template": "outdoor_landscaping",
+      "category": "Tree Service",
+      "market": "us_ca",
+      "city": "Newburgh",
+      "state": "NY",
+      "phone": ""
+    },
+    "la_neta_food_truck": {
+      "crm_id": 233,
+      "name": "La Neta Food Truck",
+      "template": "food_dining",
+      "category": "Food Truck",
+      "market": "us_ca",
+      "city": "Houston",
+      "state": "TX",
+      "phone": ""
+    },
+    "aarons_auto_detailing": {
+      "crm_id": 234,
+      "name": "Aaron's Auto Detailing",
+      "template": "auto_service",
+      "category": "Auto Detailing",
+      "market": "us_ca",
+      "city": "Shelby Township",
+      "state": "MI",
+      "phone": ""
+    },
+    "oanas_chip_wagon": {
+      "crm_id": 235,
+      "name": "Oana's Chip Wagon",
+      "template": "food_dining",
+      "category": "Food Stand / Chip Wagon",
+      "market": "us_ca",
+      "city": "Elora",
+      "state": "ON",
+      "phone": ""
+    },
+    "orchard_medical_centre_walk_in_clinic": {
+      "crm_id": 236,
+      "name": "Orchard Medical Centre & Walk-In Clinic",
+      "template": "medical_clinic",
+      "category": "Medical Clinic",
+      "market": "us_ca",
+      "city": "Kelowna",
+      "state": "BC",
+      "phone": ""
+    },
+    "primrose_manor": {
+      "crm_id": 237,
+      "name": "Primrose Manor",
+      "template": "medical_clinic",
+      "category": "Hospitality / Manor",
+      "market": "us_ca",
+      "city": "Cornwall",
+      "state": "ON",
+      "phone": ""
+    },
+    "acreage_solutions": {
+      "crm_id": 238,
+      "name": "Acreage Solutions",
+      "template": "outdoor_landscaping",
+      "category": "Property & Acreage Services",
+      "market": "us_ca",
+      "city": "Brockville",
+      "state": "ON",
+      "phone": ""
+    },
+    "advanced_insulation_systems": {
+      "crm_id": 239,
+      "name": "Advanced Insulation Systems",
+      "template": "home_trades",
+      "category": "Insulation Contractor",
+      "market": "us_ca",
+      "city": "Eastern Ontario",
+      "state": "ON",
+      "phone": ""
+    },
+    "red_dragon_dairy": {
+      "crm_id": 240,
+      "name": "Red Dragon Dairy",
+      "template": "food_dining",
+      "category": "Specialty Dairy & Farm Store",
+      "market": "us_ca",
+      "city": "Salford",
+      "state": "ON",
+      "phone": ""
+    },
+    "blossom_hills_gallery_gardens": {
+      "crm_id": 241,
+      "name": "Blossom Hills Gallery & Gardens",
+      "template": "showroom_realty",
+      "category": "Artisan Gallery & Jewelry",
+      "market": "us_ca",
+      "city": "Holland Centre",
+      "state": "ON",
+      "phone": ""
+    },
+    "911_auto_glass_detail_express": {
+      "crm_id": 242,
+      "name": "911 Auto Glass & Detail Express",
+      "template": "auto_service",
+      "category": "Auto Glass & Detailing",
+      "market": "us_ca",
+      "city": "Brantford",
+      "state": "ON",
+      "phone": ""
+    },
+    "navellis_deli": {
+      "crm_id": 243,
+      "name": "Navelli's Deli",
+      "template": "food_dining",
+      "category": "Deli & Catering",
+      "market": "us_ca",
+      "city": "Sarnia",
+      "state": "ON",
+      "phone": ""
+    },
+    "makpol_granite_counter_tops": {
+      "crm_id": 244,
+      "name": "Makpol Granite Counter Tops",
+      "template": "showroom_realty",
+      "category": "Stone & Countertop Fabrication",
+      "market": "us_ca",
+      "city": "St. Catharines",
+      "state": "ON",
+      "phone": ""
+    },
+    "trails_end_lodge": {
+      "crm_id": 245,
+      "name": "Trail's End Lodge",
+      "template": "hospitality_venue",
+      "category": "Lodge & Resort",
+      "market": "us_ca",
+      "city": "Bobcaygeon",
+      "state": "ON",
+      "phone": ""
+    },
+    "the_village_yoga_studio": {
+      "crm_id": 246,
+      "name": "The Village Yoga Studio",
+      "template": "modern_local",
+      "category": "Yoga & Wellness Studio",
+      "market": "us_ca",
+      "city": "Lakefield",
+      "state": "ON",
+      "phone": ""
+    },
+    "alterations_by_emilie": {
+      "crm_id": 247,
+      "name": "Alterations by Emilie",
+      "template": "modern_local",
+      "category": "Tailoring & Alterations",
+      "market": "us_ca",
+      "city": "Toronto",
+      "state": "ON",
+      "phone": ""
+    },
+    "kate_jasper_psychotherapy": {
+      "crm_id": 248,
+      "name": "Kate Jasper Psychotherapy",
+      "template": "medical_clinic",
+      "category": "Psychotherapy Practice",
+      "market": "us_ca",
+      "city": "Goderich",
+      "state": "ON",
+      "phone": ""
+    },
+    "beauty_addiction": {
+      "crm_id": 249,
+      "name": "Beauty Addiction",
+      "template": "barber_salon",
+      "category": "Beauty & Nail Salon",
+      "market": "us_ca",
+      "city": "Harrow",
+      "state": "ON",
+      "phone": ""
+    },
+    "p_tisserie_daniel": {
+      "crm_id": 250,
+      "name": "Pâtisserie Daniel",
+      "template": "food_dining",
+      "category": "Bakery & Custom Cakes",
+      "market": "us_ca",
+      "city": "Victoria",
+      "state": "BC",
+      "phone": ""
+    },
+    "doodlebug_chocolates": {
+      "crm_id": 251,
+      "name": "DoodleBug Chocolates",
+      "template": "food_dining",
+      "category": "Artisanal Chocolatier",
+      "market": "us_ca",
+      "city": "Castlegar",
+      "state": "BC",
+      "phone": ""
+    },
+    "sea_stars_childcare_centre": {
+      "crm_id": 252,
+      "name": "Sea Stars Childcare Centre",
+      "template": "modern_local",
+      "category": "Childcare Centre",
+      "market": "us_ca",
+      "city": "Surrey",
+      "state": "BC",
+      "phone": ""
+    },
+    "little_montessori_child_care": {
+      "crm_id": 253,
+      "name": "Little Montessori Child Care",
+      "template": "modern_local",
+      "category": "Montessori Daycare",
+      "market": "us_ca",
+      "city": "Burnaby",
+      "state": "BC",
+      "phone": ""
+    },
+    "yukolicious_artisanal_foods": {
+      "crm_id": 254,
+      "name": "Yukolicious Artisanal Foods",
+      "template": "food_dining",
+      "category": "Artisanal Specialty Foods",
+      "market": "us_ca",
+      "city": "Surrey",
+      "state": "BC",
+      "phone": ""
+    },
+    "pourquoi_pas_patisserie": {
+      "crm_id": 255,
+      "name": "Pourquoi Pas Patisserie",
+      "template": "food_dining",
+      "category": "Pastry Shop",
+      "market": "us_ca",
+      "city": "Coquitlam",
+      "state": "BC",
+      "phone": ""
+    },
+    "pine_sushi_square": {
+      "crm_id": 256,
+      "name": "Pine Sushi Square",
+      "template": "food_dining",
+      "category": "Sushi Restaurant",
+      "market": "us_ca",
+      "city": "North Vancouver",
+      "state": "BC",
+      "phone": ""
+    },
+    "gottagoat_farm": {
+      "crm_id": 257,
+      "name": "GottaGoat Farm",
+      "template": "food_dining",
+      "category": "Farm & Artisanal Goods",
+      "market": "us_ca",
+      "city": "Penticton",
+      "state": "BC",
+      "phone": ""
+    },
+    "tba_farms_ltd": {
+      "crm_id": 258,
+      "name": "TBA Farms LTD",
+      "template": "food_dining",
+      "category": "Orchard & Fruit Stand",
+      "market": "us_ca",
+      "city": "West Kelowna",
+      "state": "BC",
+      "phone": ""
+    },
+    "reinette_caf_p_tisserie_ltd": {
+      "crm_id": 259,
+      "name": "Reinette Café & Pâtisserie Ltd.",
+      "template": "food_dining",
+      "category": "French Café & Bakery",
+      "market": "us_ca",
+      "city": "Edmonton",
+      "state": "AB",
+      "phone": ""
+    },
+    "lucky_dim_sum": {
+      "crm_id": 260,
+      "name": "Lucky Dim Sum",
+      "template": "food_dining",
+      "category": "Dim Sum Market",
+      "market": "us_ca",
+      "city": "Calgary",
+      "state": "AB",
+      "phone": ""
+    },
+    "blacklion_stone_deck": {
+      "crm_id": 261,
+      "name": "Blacklion Stone & Deck",
+      "template": "showroom_realty",
+      "category": "Landscaping & Hardscaping",
+      "market": "us_ca",
+      "city": "Calgary",
+      "state": "AB",
+      "phone": ""
+    },
+    "travinas_mobile_interior_auto_detailing": {
+      "crm_id": 262,
+      "name": "Travina's Mobile Interior Auto Detailing",
+      "template": "auto_service",
+      "category": "Auto Detailing",
+      "market": "us_ca",
+      "city": "Barrhead",
+      "state": "AB",
+      "phone": ""
+    },
+    "incity_towing": {
+      "crm_id": 263,
+      "name": "Incity Towing",
+      "template": "auto_service",
+      "category": "Towing Service",
+      "market": "us_ca",
+      "city": "Calgary",
+      "state": "AB",
+      "phone": ""
+    },
+    "dc_woodworks": {
+      "crm_id": 264,
+      "name": "DC Woodworks",
+      "template": "showroom_realty",
+      "category": "Custom Carpentry & Decor",
+      "market": "us_ca",
+      "city": "Dartmouth",
+      "state": "NS",
+      "phone": ""
+    },
+    "d_b_electric": {
+      "crm_id": 265,
+      "name": "D.B. Electric",
+      "template": "home_trades",
+      "category": "Electrical Contractor",
+      "market": "us_ca",
+      "city": "Upper Brookside",
+      "state": "NS",
+      "phone": ""
+    },
+    "cafe_trocadero": {
+      "crm_id": 266,
+      "name": "Cafe Trocadero",
+      "template": "food_dining",
+      "category": "Cafe & Eatery",
+      "market": "us_ca",
+      "city": "Dauphin",
+      "state": "MB",
+      "phone": ""
+    },
+    "core_concrete_manitoba": {
+      "crm_id": 267,
+      "name": "Core Concrete Manitoba",
+      "template": "home_trades",
+      "category": "Concrete Contractor",
+      "market": "us_ca",
+      "city": "Richer",
+      "state": "MB",
+      "phone": ""
+    },
+    "pearl_luxe_co_day_spa": {
+      "crm_id": 268,
+      "name": "Pearl & Luxe Co. Day Spa",
+      "template": "barber_salon",
+      "category": "Day Spa & Wellness",
+      "market": "us_ca",
+      "city": "Humboldt",
+      "state": "SK",
+      "phone": ""
+    },
+    "co_luxury": {
+      "crm_id": 269,
+      "name": "CO-LUXURY",
+      "template": "barber_salon",
+      "category": "Nail & Lash Salon",
+      "market": "us_ca",
+      "city": "Montreal",
+      "state": "QC",
+      "phone": ""
+    },
+    "gajanan_builders_and_developers": {
+      "crm_id": 270,
+      "name": "Gajanan Builders and Developers",
+      "template": "showroom_realty",
+      "category": "Construction & Real Estate",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (MIDC)",
+      "state": "MH",
+      "phone": "+91 98454 50943"
+    },
+    "shree_gayatri_marble": {
+      "crm_id": 271,
+      "name": "Shree Gayatri Marble",
+      "template": "showroom_realty",
+      "category": "Marble & Granite Showroom",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Khedshi)",
+      "state": "MH",
+      "phone": "+91 98904 55498"
+    },
+    "umiya_marble": {
+      "crm_id": 272,
+      "name": "Umiya Marble",
+      "template": "showroom_realty",
+      "category": "Marble & Granite Showroom",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (MIDC Mirjole)",
+      "state": "MH",
+      "phone": "+91 94203 78883"
+    },
+    "subham_furniture": {
+      "crm_id": 273,
+      "name": "Subham Furniture",
+      "template": "showroom_realty",
+      "category": "Furniture Showroom",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Patwardhan Wadi)",
+      "state": "MH",
+      "phone": "+91 70384 32270"
+    },
+    "nakoda_jewellers": {
+      "crm_id": 274,
+      "name": "Nakoda Jewellers",
+      "template": "showroom_realty",
+      "category": "Jewellery Showroom",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Maruti Mandir)",
+      "state": "MH",
+      "phone": "+91 94212 29292"
+    },
+    "trimbake_hospital": {
+      "crm_id": 275,
+      "name": "Trimbake Hospital",
+      "template": "medical_clinic",
+      "category": "Hospital & Maternity Care",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Maruti Mandir)",
+      "state": "MH",
+      "phone": "+91 97246 35962"
+    },
+    "prime_diagnostics": {
+      "crm_id": 276,
+      "name": "Prime Diagnostics",
+      "template": "medical_clinic",
+      "category": "Diagnostic & Pathology Center",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Shivaji Nagar)",
+      "state": "MH",
+      "phone": "+91 73832 16717"
+    },
+    "hotel_giriratna_railotel": {
+      "crm_id": 277,
+      "name": "Hotel Giriratna Railotel",
+      "template": "medical_clinic",
+      "category": "Hotel & Hospitality",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Kuwarbav)",
+      "state": "MH",
+      "phone": "+91 78750 60708"
+    },
+    "maratha_residency": {
+      "crm_id": 278,
+      "name": "Maratha Residency",
+      "template": "hospitality_venue",
+      "category": "Hotel & Lodging",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Nachane)",
+      "state": "MH",
+      "phone": "+91 98224 85533"
+    },
+    "hotel_vihar_deluxe": {
+      "crm_id": 279,
+      "name": "Hotel Vihar Deluxe",
+      "template": "hospitality_venue",
+      "category": "Hotel & Lodging",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Shivaji Nagar)",
+      "state": "MH",
+      "phone": "+91 124 620 1126"
+    },
+    "swati_distributors": {
+      "crm_id": 280,
+      "name": "Swati Distributors",
+      "template": "home_trades",
+      "category": "Solar & Net Metering Solutions",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Salvi Stop)",
+      "state": "MH",
+      "phone": "+91 97669 60999"
+    },
+    "anand_hardware_traders": {
+      "crm_id": 281,
+      "name": "Anand Hardware Traders",
+      "template": "home_trades",
+      "category": "Industrial Hardware & Tools",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (MIDC Mirjole)",
+      "state": "MH",
+      "phone": "02352-2258414"
+    },
+    "madhuraj_cashew_factory": {
+      "crm_id": 282,
+      "name": "Madhuraj Cashew Factory",
+      "template": "food_dining",
+      "category": "Cashew Processing & Agro Products",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Maruti Mandir)",
+      "state": "MH",
+      "phone": "+91 98813 74344"
+    },
+    "jagrut_tyres": {
+      "crm_id": 283,
+      "name": "Jagrut Tyres",
+      "template": "auto_service",
+      "category": "Tyre Showroom & Wheel Services",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (MIDC Nachane Road)",
+      "state": "MH",
+      "phone": "+91 80079 72872"
+    },
+    "poshmark_interiors": {
+      "crm_id": 284,
+      "name": "Poshmark Interiors",
+      "template": "showroom_realty",
+      "category": "Interior Design Studio",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Siddhivinayak Residency)",
+      "state": "MH",
+      "phone": "+91 84848 66600"
+    },
+    "swayamwar_mangal_karyalaya": {
+      "crm_id": 285,
+      "name": "Swayamwar Mangal Karyalaya",
+      "template": "hospitality_venue",
+      "category": "Banquet Hall & Wedding Venue",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Mal Naka)",
+      "state": "MH",
+      "phone": "+91 97646 08189"
+    },
+    "diwakars_dental_care": {
+      "crm_id": 286,
+      "name": "Diwakar's Dental Care",
+      "template": "medical_clinic",
+      "category": "Dental Clinic",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Maruti Mandir)",
+      "state": "MH",
+      "phone": "+91 90545 97611"
+    },
+    "medicheck_diagnostic_center": {
+      "crm_id": 287,
+      "name": "Medicheck Diagnostic Center",
+      "template": "medical_clinic",
+      "category": "Diagnostic & Pathology Center",
+      "market": "ratnagiri",
+      "city": "Ratnagiri (Maruti Mandir)",
+      "state": "MH",
+      "phone": "+91 70283 18994"
+    }
+  }
+}
