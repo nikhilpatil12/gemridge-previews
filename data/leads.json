@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01 21:42:16 UTC",
-  "count": 198,
+  "generated_at": "2026-12-02 19:39:24 UTC",
+  "count": 208,
   "leads": {
     "tha_barber_shop": {
       "name": "Tha Barber Shop",
@@ -1980,6 +1980,106 @@
       "city": "Ratnagiri (Maruti Mandir)",
       "state": "MH",
       "phone": "+91 70283 18994"
+    },
+    "tranquillity_beach_resort": {
+      "crm_id": 288,
+      "name": "Tranquillity Beach Resort",
+      "template": "medical_clinic",
+      "category": "Beach Resort & Hospitality",
+      "market": "ratnagiri",
+      "city": "Malgund (Ganpatipule)",
+      "state": "MH",
+      "phone": "+91 94036 10375"
+    },
+    "hotel_deluxe_krishna_sea_view": {
+      "crm_id": 289,
+      "name": "Hotel Deluxe Krishna Sea View",
+      "template": "hospitality_venue",
+      "category": "Hotel & Sea-View Resort",
+      "market": "ratnagiri",
+      "city": "Ganpatipule",
+      "state": "MH",
+      "phone": "+91 99606 09415"
+    },
+    "villa_the_casabella": {
+      "crm_id": 290,
+      "name": "Villa The Casabella",
+      "template": "outdoor_landscaping",
+      "category": "Luxury Private Pool Villa",
+      "market": "ratnagiri",
+      "city": "Ganpatipule",
+      "state": "MH",
+      "phone": "+91 89281 15521"
+    },
+    "zuluk_luxury_pool_villa": {
+      "crm_id": 291,
+      "name": "Zuluk Luxury Pool Villa",
+      "template": "outdoor_landscaping",
+      "category": "Luxury Private Pool Villa",
+      "market": "ratnagiri",
+      "city": "Ratnagiri",
+      "state": "MH",
+      "phone": "+91 83900 72000"
+    },
+    "digant_home_retreat_digant_villa": {
+      "crm_id": 292,
+      "name": "Digant Home Retreat (Digant Villa)",
+      "template": "modern_local",
+      "category": "Sea-View Villa & Stay",
+      "market": "ratnagiri",
+      "city": "Nevare (Aare-Ware Rd)",
+      "state": "MH",
+      "phone": "+91 96876 76900"
+    },
+    "yogayog_homestay": {
+      "crm_id": 293,
+      "name": "Yogayog Homestay",
+      "template": "modern_local",
+      "category": "Coastal Homestay",
+      "market": "ratnagiri",
+      "city": "Malgund (Ganpatipule)",
+      "state": "MH",
+      "phone": "+91 91305 99955"
+    },
+    "salt_water_beach_resort": {
+      "crm_id": 294,
+      "name": "Salt Water Beach Resort",
+      "template": "hospitality_venue",
+      "category": "Beach Resort & Tents",
+      "market": "ratnagiri",
+      "city": "Harnai / Saldure (Dapoli)",
+      "state": "MH",
+      "phone": "+91 70416 64031"
+    },
+    "sea_view_beach_resort": {
+      "crm_id": 295,
+      "name": "Sea View Beach Resort",
+      "template": "medical_clinic",
+      "category": "Beach Resort & Hospitality",
+      "market": "ratnagiri",
+      "city": "Karde (Dapoli)",
+      "state": "MH",
+      "phone": "+91 73835 21672"
+    },
+    "smc_developers": {
+      "crm_id": 296,
+      "name": "SMC Developers",
+      "template": "showroom_realty",
+      "category": "Real Estate & Builders",
+      "market": "ratnagiri",
+      "city": "Chiplun (Ratnagiri Dist)",
+      "state": "MH",
+      "phone": "+91 86988 83939"
+    },
+    "parijat_agro_tourism": {
+      "crm_id": 299,
+      "name": "Parijat Agro Tourism",
+      "template": "modern_local",
+      "category": "Agro Tourism & Coastal Stay",
+      "market": "ratnagiri",
+      "city": "Kasop (Pawas Rd)",
+      "state": "MH",
+      "phone": "+91 70412 85023"
     }
   }
 }
