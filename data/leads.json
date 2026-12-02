@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 19:39:24 UTC",
+  "generated_at": "2026-12-02 19:52:03 UTC",
   "count": 208,
   "leads": {
     "tha_barber_shop": {
@@ -1474,7 +1474,7 @@
     "primrose_manor": {
       "crm_id": 237,
       "name": "Primrose Manor",
-      "template": "medical_clinic",
+      "template": "hospitality_venue",
       "category": "Hospitality / Manor",
       "market": "us_ca",
       "city": "Cornwall",
@@ -1564,7 +1564,7 @@
     "the_village_yoga_studio": {
       "crm_id": 246,
       "name": "The Village Yoga Studio",
-      "template": "modern_local",
+      "template": "hospitality_venue",
       "category": "Yoga & Wellness Studio",
       "market": "us_ca",
       "city": "Lakefield",
@@ -1874,7 +1874,7 @@
     "hotel_giriratna_railotel": {
       "crm_id": 277,
       "name": "Hotel Giriratna Railotel",
-      "template": "medical_clinic",
+      "template": "hospitality_venue",
       "category": "Hotel & Hospitality",
       "market": "ratnagiri",
       "city": "Ratnagiri (Kuwarbav)",
@@ -1984,7 +1984,7 @@
     "tranquillity_beach_resort": {
       "crm_id": 288,
       "name": "Tranquillity Beach Resort",
-      "template": "medical_clinic",
+      "template": "hospitality_venue",
       "category": "Beach Resort & Hospitality",
       "market": "ratnagiri",
       "city": "Malgund (Ganpatipule)",
@@ -2004,7 +2004,7 @@
     "villa_the_casabella": {
       "crm_id": 290,
       "name": "Villa The Casabella",
-      "template": "outdoor_landscaping",
+      "template": "hospitality_venue",
       "category": "Luxury Private Pool Villa",
       "market": "ratnagiri",
       "city": "Ganpatipule",
@@ -2014,7 +2014,7 @@
     "zuluk_luxury_pool_villa": {
       "crm_id": 291,
       "name": "Zuluk Luxury Pool Villa",
-      "template": "outdoor_landscaping",
+      "template": "hospitality_venue",
       "category": "Luxury Private Pool Villa",
       "market": "ratnagiri",
       "city": "Ratnagiri",
@@ -2024,7 +2024,7 @@
     "digant_home_retreat_digant_villa": {
       "crm_id": 292,
       "name": "Digant Home Retreat (Digant Villa)",
-      "template": "modern_local",
+      "template": "hospitality_venue",
       "category": "Sea-View Villa & Stay",
       "market": "ratnagiri",
       "city": "Nevare (Aare-Ware Rd)",
@@ -2034,7 +2034,7 @@
     "yogayog_homestay": {
       "crm_id": 293,
       "name": "Yogayog Homestay",
-      "template": "modern_local",
+      "template": "hospitality_venue",
       "category": "Coastal Homestay",
       "market": "ratnagiri",
       "city": "Malgund (Ganpatipule)",
@@ -2054,7 +2054,7 @@
     "sea_view_beach_resort": {
       "crm_id": 295,
       "name": "Sea View Beach Resort",
-      "template": "medical_clinic",
+      "template": "hospitality_venue",
       "category": "Beach Resort & Hospitality",
       "market": "ratnagiri",
       "city": "Karde (Dapoli)",
@@ -2074,7 +2074,7 @@
     "parijat_agro_tourism": {
       "crm_id": 299,
       "name": "Parijat Agro Tourism",
-      "template": "modern_local",
+      "template": "hospitality_venue",
       "category": "Agro Tourism & Coastal Stay",
       "market": "ratnagiri",
       "city": "Kasop (Pawas Rd)",

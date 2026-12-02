@@ -540,8 +540,8 @@ window.GEMRIDGE_CATALOG = (function () {
   const KEYWORD_RULES = [
     ["barber_salon", /(barber|hair\s?salon|nail|lash|beauty|spa|tattoo|henna|grooming|parlour|parlor)/i],
     ["auto_service", /(auto|car\b|collision|towing|mechanic|diesel|tyre|tire|detailing|glass|wheel)/i],
-    ["medical_clinic", /(dental|dentist|chiro|clinic|hospital|diagnostic|pathology|medical|psychotherap|therapy|maternity|health|doctor|physio)/i],
-    ["hospitality_venue", /(hotel|lodging|resort|lodge|banquet|wedding\s?venue|karyalaya|manor|inn\b|motel)/i],
+    ["hospitality_venue", /(hospitality|hotel|lodging|resort|lodge|banquet|wedding\s?venue|karyalaya|manor|inn\b|motel|villa|homestay|agro\s?tourism)/i],
+    ["medical_clinic", /(dental|dentist|chiro|clinic|\bhospital\b|diagnostic|pathology|medical|psychotherap|therapy|maternity|health|doctor|physio)/i],
     ["showroom_realty", /(marble|granite|builder|real\s?estate|interior|furniture|jewel|countertop|stone\b|architect|tile|decor|masonry)/i],
     ["food_dining", /(restaurant|taco|cafe|café|bakery|pastry|sushi|deli|catering|food|bbq|chocolate|cashew|orchard|farm|dairy|dim sum|grocery)/i],
     ["outdoor_landscaping", /(landscap|tree\b|pool|lawn|nursery|outdoor|acreage|fenc)/i],
