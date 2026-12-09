@@ -64,7 +64,10 @@ window.GEMRIDGE_RESOLVER = (function () {
     const params = new URLSearchParams(window.location.search);
     const pathSlug = window.location.pathname.replace(/^\/+|\/+$/g, "");
     const rawC = params.get("c") || params.get("client") || (!params.has("gallery") && pathSlug && pathSlug !== "index.html" ? pathSlug : "");
-    const isGallery = params.get("gallery") === "1" || !rawC;
+    const galleryParam = (params.get("gallery") || "").trim().toLowerCase();
+    const marketParam = (params.get("market") || "").trim().toLowerCase();
+    const isGallery = Boolean(galleryParam) || !rawC;
+    const galleryMarket = galleryParam === "ratnagiri" || marketParam === "ratnagiri" ? "ratnagiri" : "us_ca";
 
     const registry = await loadRegistry();
     const normSlug = normalizeSlug(rawC);
@@ -73,6 +76,7 @@ window.GEMRIDGE_RESOLVER = (function () {
     if (isGallery && !regEntry) {
       return {
         mode: "showcase",
+        galleryMarket,
         registry,
       };
     }
@@ -117,6 +121,8 @@ window.GEMRIDGE_RESOLVER = (function () {
         specs: regEntry && Array.isArray(regEntry.specs) ? regEntry.specs : null,
         reviews: regEntry && Array.isArray(regEntry.reviews) ? regEntry.reviews : null,
         faqs: regEntry && Array.isArray(regEntry.faqs) ? regEntry.faqs : null,
+        heroImage: params.get("img") || (regEntry && regEntry.heroImage) || `/images/${tpl.id}.webp`,
+        galleryImages: regEntry && Array.isArray(regEntry.galleryImages) ? regEntry.galleryImages : null,
         hideBanner: params.get("clean") === "1" || params.get("banner") === "0",
       },
       registry,
