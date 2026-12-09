@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 19:52:03 UTC",
-  "count": 208,
+  "generated_at": "2026-12-09 17:28:05 UTC",
+  "count": 220,
   "leads": {
     "tha_barber_shop": {
       "name": "Tha Barber Shop",
@@ -1514,7 +1514,7 @@
     "blossom_hills_gallery_gardens": {
       "crm_id": 241,
       "name": "Blossom Hills Gallery & Gardens",
-      "template": "showroom_realty",
+      "template": "library_cultural",
       "category": "Artisan Gallery & Jewelry",
       "market": "us_ca",
       "city": "Holland Centre",
@@ -2074,12 +2074,132 @@
     "parijat_agro_tourism": {
       "crm_id": 299,
       "name": "Parijat Agro Tourism",
-      "template": "hospitality_venue",
+      "template": "civic_municipal",
       "category": "Agro Tourism & Coastal Stay",
       "market": "ratnagiri",
       "city": "Kasop (Pawas Rd)",
       "state": "MH",
       "phone": "+91 70412 85023"
+    },
+    "serc_manitoba": {
+      "crm_id": 304,
+      "name": "SERC Manitoba",
+      "template": "nonprofit_org",
+      "category": "Nonprofit Health Education",
+      "market": "us_ca",
+      "city": "Winnipeg",
+      "state": "MB",
+      "phone": "(204) 727-0417"
+    },
+    "housing_assistance_council_ruralhome_org": {
+      "crm_id": 305,
+      "name": "Housing Assistance Council (Ruralhome.org)",
+      "template": "nonprofit_org",
+      "category": "Nonprofit Rural Housing",
+      "market": "us_ca",
+      "city": "Washington",
+      "state": "DC",
+      "phone": "(202) 842-8600"
+    },
+    "yakima_valley_libraries_yvl": {
+      "crm_id": 306,
+      "name": "Yakima Valley Libraries (YVL)",
+      "template": "library_cultural",
+      "category": "Public Library & Education",
+      "market": "us_ca",
+      "city": "Yakima",
+      "state": "WA",
+      "phone": ""
+    },
+    "mexican_american_opportunity_foundation_maof": {
+      "crm_id": 307,
+      "name": "Mexican American Opportunity Foundation (MAOF)",
+      "template": "nonprofit_org",
+      "category": "Nonprofit Community Services",
+      "market": "us_ca",
+      "city": "Montebello",
+      "state": "CA",
+      "phone": "(323) 890-9600"
+    },
+    "central_district_community_preservation_development_authority_cdcpda": {
+      "crm_id": 308,
+      "name": "Central District Community Preservation & Development Authority (CDCPDA)",
+      "template": "nonprofit_org",
+      "category": "Nonprofit Community & Heritage",
+      "market": "us_ca",
+      "city": "Seattle",
+      "state": "WA",
+      "phone": ""
+    },
+    "iacet": {
+      "crm_id": 309,
+      "name": "IACET",
+      "template": "nonprofit_org",
+      "category": "Nonprofit Accreditation Association",
+      "market": "us_ca",
+      "city": "Sterling",
+      "state": "VA",
+      "phone": "(703) 738-7194"
+    },
+    "town_of_del_norte": {
+      "crm_id": 310,
+      "name": "Town of Del Norte",
+      "template": "civic_municipal",
+      "category": "Municipal Government",
+      "market": "us_ca",
+      "city": "Del Norte",
+      "state": "CO",
+      "phone": "(719) 657-2708"
+    },
+    "city_of_westport": {
+      "crm_id": 311,
+      "name": "City of Westport",
+      "template": "civic_municipal",
+      "category": "Tourism & Municipal Services",
+      "market": "us_ca",
+      "city": "Westport",
+      "state": "WA",
+      "phone": "(360) 268-0131"
+    },
+    "city_of_oxford": {
+      "crm_id": 312,
+      "name": "City of Oxford",
+      "template": "civic_municipal",
+      "category": "Municipal Government",
+      "market": "us_ca",
+      "city": "Oxford",
+      "state": "MS",
+      "phone": "270-791-0009"
+    },
+    "city_of_montebello": {
+      "crm_id": 313,
+      "name": "City of Montebello",
+      "template": "civic_municipal",
+      "category": "Municipal Government",
+      "market": "us_ca",
+      "city": "Montebello",
+      "state": "CA",
+      "phone": "(323) 887-1200"
+    },
+    "minnesota_alliance_of_local_history_museums_malhm": {
+      "crm_id": 314,
+      "name": "Minnesota Alliance of Local History Museums (MALHM)",
+      "template": "library_cultural",
+      "category": "Nonprofit Cultural Heritage",
+      "market": "us_ca",
+      "city": "Saint Paul",
+      "state": "MN",
+      "phone": "(612) 500-7460"
+    },
+    "the_friends_of_the_saint_paul_public_library": {
+      "crm_id": 315,
+      "name": "The Friends of the Saint Paul Public Library",
+      "template": "library_cultural",
+      "category": "Nonprofit Library & Education",
+      "market": "us_ca",
+      "city": "Saint Paul",
+      "state": "MN",
+      "phone": "651-222-3242"
     }
   }
 }

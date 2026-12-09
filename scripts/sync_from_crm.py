@@ -18,6 +18,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_JSON = REPO_ROOT / "data" / "leads.json"
 
 KEYWORD_RULES = (
+    ("library_cultural", re.compile(r"(librar|museum|history|literacy|archive|cultural|gallery|friends of.*library)", re.I)),
+    ("civic_municipal", re.compile(r"(municipal|city of|town of|government|civic|county|borough|village of|utility board|tourism)", re.I)),
+    ("nonprofit_org", re.compile(r"(nonprofit|foundation|association|charity|community|housing|conservation|alliance|heritage|preservation|authority|education|serc\b|iacet|maof|cdcpda|ruralhome)", re.I)),
     ("barber_salon", re.compile(r"(barber|hair\s?salon|nail|lash|beauty|spa|tattoo|henna|grooming|parlour|parlor)", re.I)),
     ("auto_service", re.compile(r"(auto|car\b|collision|towing|mechanic|diesel|tyre|tire|detailing|glass|wheel)", re.I)),
     ("hospitality_venue", re.compile(r"(hospitality|hotel|lodging|resort|lodge|banquet|wedding\s?venue|karyalaya|manor|inn\b|motel|villa|homestay|agro\s?tourism)", re.I)),
