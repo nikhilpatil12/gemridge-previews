@@ -534,7 +534,7 @@ window.GEMRIDGE_RENDERER = (function () {
     if (banner) {
       banner.classList.remove("hidden");
       if (bannerText) {
-        bannerText.innerHTML = `Unofficial design concept for <strong>${esc(profile.name)}</strong> (${esc(tpl.layoutLabel || tpl.shortLabel)}) by Gemridge. Not affiliated with or endorsed by the business. Sample content only.`;
+        bannerText.innerHTML = `<span class="bn-full">Unofficial design concept for <strong>${esc(profile.name)}</strong> (${esc(tpl.layoutLabel || tpl.shortLabel)}) by Gemridge. Not affiliated with or endorsed by the business. Sample content only.</span><span class="bn-short">Unofficial concept · sample content only</span>`;
       }
     }
 
@@ -683,7 +683,7 @@ window.GEMRIDGE_RENDERER = (function () {
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <span>&copy; ${new Date().getFullYear()} ${esc(profile.name)}${profile.city ? ` · ${esc(profile.city)}` : ""}. All rights reserved.</span>
+          <span>Unofficial design concept for ${esc(profile.name)}${profile.city ? ` · ${esc(profile.city)}` : ""}. Not affiliated with or endorsed by the business. Sample content only.</span>
           <span>Concept website crafted by <a href="/?gallery=${profile.market === "ratnagiri" ? "ratnagiri" : "1"}" style="text-decoration:underline;font-weight:600;">Gemridge</a></span>
         </div>
       </footer>
@@ -917,21 +917,6 @@ window.GEMRIDGE_RENDERER = (function () {
     if (banner) banner.classList.add("hidden");
 
     const templates = window.GEMRIDGE_CATALOG.listTemplates();
-    const samples = isRtg
-      ? [
-          { slug: "sample_medical_clinic", q: "&t=medical_clinic&market=ratnagiri&city=Ratnagiri&state=MH" },
-          { slug: "sample_hospitality_venue", q: "&t=hospitality_venue&market=ratnagiri&city=Ratnagiri&state=MH" },
-          { slug: "sample_auto_service", q: "&t=auto_service&market=ratnagiri&city=Ratnagiri&state=MH" },
-          { slug: "sample_showroom_realty", q: "&t=showroom_realty&market=ratnagiri&city=Ratnagiri&state=MH" },
-        ]
-      : [
-          { slug: "sample_nonprofit_org", q: "&t=nonprofit_org" },
-          { slug: "sample_library_cultural", q: "&t=library_cultural" },
-          { slug: "sample_civic_municipal", q: "&t=civic_municipal" },
-          { slug: "sample_barber_salon", q: "&t=barber_salon" },
-          { slug: "sample_home_trades", q: "&t=home_trades" },
-        ];
-
     // Slug launcher is internal-only: reachable via ?gallery=1&launcher=1, not linked from the public gallery.
     const showLauncher = new URLSearchParams(window.location.search).get("launcher") === "1";
     const defaultSlug = isRtg ? "sample_hospitality_venue" : "sample_nonprofit_org";
@@ -956,7 +941,7 @@ window.GEMRIDGE_RENDERER = (function () {
             <div>
               <label for="sbTpl">Industry Template</label>
               <select id="sbTpl">
-                ${templates.map((t) => `<option value="${esc(t.id)}">${esc(t.label)}</option>`).join("")}
+                ${templates.map((t) => `<option value="${esc(t.id)}"${defaultSlug === `sample_${t.id}` ? " selected" : ""}>${esc(t.label)}</option>`).join("")}
               </select>
             </div>
             <div>
@@ -966,14 +951,6 @@ window.GEMRIDGE_RENDERER = (function () {
             <button type="submit" class="btn btn-primary">${icon("external-link", 16)} Launch Preview</button>
           </form>` : ""}
 
-          <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-            <span style="font-size:0.8rem;color:#94a3b8;">Sample previews (fictional businesses):</span>
-            ${samples.map((s) => `
-              <a href="/?c=${esc(s.slug)}${esc(s.q || "")}" style="font-size:0.78rem;padding:0.25rem 0.65rem;border-radius:999px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);">
-                ?c=${esc(s.slug)}
-              </a>
-            `).join("")}
-          </div>
         </div>
       </section>
 
@@ -1032,6 +1009,12 @@ window.GEMRIDGE_RENDERER = (function () {
 
     const builder = document.getElementById("showcaseBuilder");
     if (builder) {
+      // Keep the template select in step with sample_<template> slugs.
+      document.getElementById("sbSlug").addEventListener("input", (e) => {
+        const m = String(e.target.value).trim().match(/^sample_(.+)$/);
+        const sel = document.getElementById("sbTpl");
+        if (m && Array.from(sel.options).some((o) => o.value === m[1])) sel.value = m[1];
+      });
       builder.onsubmit = (e) => {
         e.preventDefault();
         const raw = document.getElementById("sbSlug").value.trim() || defaultSlug;

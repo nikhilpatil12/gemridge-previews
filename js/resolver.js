@@ -92,7 +92,9 @@ window.GEMRIDGE_RESOLVER = (function () {
     );
     const tpl = window.GEMRIDGE_CATALOG.getTemplate(templateId);
 
-    const city = params.get("city") || (regEntry && regEntry.city) || (market === "ratnagiri" ? "Ratnagiri" : "");
+    // Fictional sample slugs get a fictional city so copy never reads "in Your Area".
+    const sampleCity = !regEntry && normSlug.startsWith("sample_") && market !== "ratnagiri" ? "Riverton" : "";
+    const city = params.get("city") || (regEntry && regEntry.city) || (market === "ratnagiri" ? "Ratnagiri" : sampleCity);
     const state = params.get("state") || (regEntry && regEntry.state) || (market === "ratnagiri" ? "MH" : "");
     // Civic/municipal concepts never show a real organization's phone number (avoids reading as the real site).
     const regPhone = tpl.layout === "civic_portal" ? "" : (regEntry && regEntry.phone);

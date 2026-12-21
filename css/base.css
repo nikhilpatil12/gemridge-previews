@@ -1962,6 +1962,17 @@ button, input, select, textarea {
   }
 }
 
+.preview-banner-text .bn-short { display: none; }
+
+@media (max-width: 600px) {
+  .preview-banner { position: static; }
+  .preview-banner-inner { padding: 0.4rem 0; gap: 0.4rem 0.6rem; }
+  .preview-banner-text { min-width: 0; font-size: 0.76rem; }
+  .preview-banner-text .bn-full { display: none; }
+  .preview-banner-text .bn-short { display: inline; }
+  .nav-actions > .btn.js-open-modal { display: none; }
+}
+
 @media (max-width: 600px) {
   body.has-sticky-cta {
     padding-bottom: 66px;
