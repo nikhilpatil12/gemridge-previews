@@ -2033,7 +2033,33 @@ button, input, select, textarea {
 }
 
 /* Pitch section */
-.pitch-card{display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:2rem;border:1px solid var(--border,rgba(128,128,128,.25));border-radius:18px}
+.pitch-card{display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:2rem;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.pitch-eyebrow{display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .8rem;border-radius:999px;border:1px solid var(--accent);color:var(--ink,var(--text,inherit));font-size:.78rem;font-weight:700;letter-spacing:.03em;margin-bottom:1rem}
+.pitch-card .section-title{margin:0 0 .75rem}
+.pitch-card .section-lead{margin:0 0 .25rem;max-width:52ch}
 .pitch-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
 .pitch-list li{display:flex;gap:.5rem;align-items:center}
-@media (max-width:640px){.pitch-card{padding:1.25rem}.pitch-card .btn{width:100%}}
+.pitch-cta{flex-shrink:0}
+.sticky-gemridge{display:none}
+.site-footer{color:var(--ink,var(--text,inherit));opacity:.82}
+@media (max-width:640px){.pitch-card{padding:1.25rem}.pitch-cta{width:100%}}
+@media (max-width:600px){
+  body.has-sticky-cta{padding-bottom:112px}
+  .mobile-sticky-bar{grid-template-columns:auto minmax(0,1fr)}
+  .sticky-gemridge{display:flex;grid-column:1 / -1;justify-content:center;align-items:center;gap:.35rem;min-height:44px;font-size:.8rem;color:var(--muted);order:-1}
+  .sticky-gemridge strong{color:var(--ink,var(--text,inherit));text-decoration:underline}
+  .mobile-sticky-bar .btn{min-height:44px}
+  /* tap targets */
+  .preview-banner-cta{padding:.7rem 1rem;font-size:.8rem;min-height:44px;display:inline-flex;align-items:center}
+  .hero-tab-btn{min-height:44px;padding:.5rem .8rem}
+  .filter-chip{min-height:44px;padding:.5rem 1rem}
+  .service-link{min-height:44px;display:inline-flex;align-items:center}
+  .nav-actions .btn,.menu-btn,.nav-menu-btn{min-height:44px}
+  .timing-pill{min-height:44px}
+  /* hero stats: even three-up row */
+  .hero-trust-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+  .hero-trust-row .trust-item strong{font-size:1rem;overflow-wrap:anywhere}
+  .hero-trust-row .trust-item span{font-size:.72rem}
+}
+@media (max-width:600px){.hs-inquire{min-height:44px}}
+@media (max-width:600px){.mobile-nav-btn{min-height:44px;min-width:44px}}

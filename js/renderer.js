@@ -266,7 +266,7 @@ window.GEMRIDGE_RENDERER = (function () {
                 <div class="hero-card-badge">${esc(profile.name)}</div>
                 <div class="hero-card-sub">${esc(profile.categoryLabel)} · ${esc(profile.city || "Local")}</div>
               </div>
-              <button type="button" class="btn btn-primary js-open-modal" style="padding:0.5rem 0.9rem;font-size:0.82rem;">Inquire ${icon("arrow-right", 15)}</button>
+              <button type="button" class="btn btn-primary js-open-modal hs-inquire" style="padding:0.5rem 0.9rem;font-size:0.82rem;">Inquire ${icon("arrow-right", 15)}</button>
             </div>
           </div>
         </div>
@@ -682,16 +682,15 @@ window.GEMRIDGE_RENDERER = (function () {
         <section id="pitch" class="section">
           <div class="container pitch-card">
             <div>
-              <span class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>About This Concept</span>
+              <span class="pitch-eyebrow"><span class="hero-eyebrow-dot"></span>About This Concept</span>
               <h2 class="section-title">Want a site like this for ${esc(profile.name)}?</h2>
               <p class="section-lead">This page is a design concept built by Gemridge. A real site would use your own photos, services, hours and reviews.</p>
               <ul class="pitch-list">
                 <li>${icon("check", 16)} Your real content, photos and branding</li>
-                <li>${icon("check", 16)} Works on phones, with call and booking buttons</li>
-                <li>${icon("check", 16)} Reach out and we will walk through next steps and pricing</li>
+                <li>${icon("check", 16)} Built for phones, with call and booking buttons</li>
               </ul>
             </div>
-            <a class="btn btn-primary" href="https://trygemridge.com" rel="noopener">Talk to Gemridge</a>
+            <a class="btn btn-primary pitch-cta" href="https://trygemridge.com" rel="noopener">Talk to Gemridge</a>
           </div>
         </section>
       </main>
@@ -704,6 +703,7 @@ window.GEMRIDGE_RENDERER = (function () {
       </footer>
 
       <div class="mobile-sticky-bar" aria-label="Quick actions">
+        <a class="sticky-gemridge" href="https://trygemridge.com" rel="noopener">Like this look? <strong>Talk to Gemridge &rarr;</strong></a>
         <a class="btn btn-outline-dark" href="${esc(cleanTelHref(profile.phone))}">${icon("phone", 15)} Call</a>
         <button type="button" class="btn btn-primary js-open-modal">${esc(tpl.ctaPrimary)}</button>
       </div>
