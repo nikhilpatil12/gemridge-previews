@@ -92,9 +92,13 @@ window.GEMRIDGE_RESOLVER = (function () {
     );
     const tpl = window.GEMRIDGE_CATALOG.getTemplate(templateId);
 
-    const city = params.get("city") || (regEntry && regEntry.city) || (market === "ratnagiri" ? "Ratnagiri" : "");
+    // Fictional sample slugs get a fictional city so copy never reads "in Your Area".
+    const sampleCity = !regEntry && normSlug.startsWith("sample_") && market !== "ratnagiri" ? "Riverton" : "";
+    const city = params.get("city") || (regEntry && regEntry.city) || (market === "ratnagiri" ? "Ratnagiri" : sampleCity);
     const state = params.get("state") || (regEntry && regEntry.state) || (market === "ratnagiri" ? "MH" : "");
-    const phone = params.get("phone") || (regEntry && regEntry.phone) || (market === "ratnagiri" ? "+91 98000 00000" : "(555) 234-5678");
+    // Civic/municipal concepts never show a real organization's phone number (avoids reading as the real site).
+    const regPhone = tpl.layout === "civic_portal" ? "" : (regEntry && regEntry.phone);
+    const phone = params.get("phone") || regPhone || (market === "ratnagiri" ? "+91 98000 00000" : "(555) 234-5678");
     const email = params.get("email") || (regEntry && regEntry.email) || "";
     const tagline = params.get("tagline") || (regEntry && regEntry.tagline) || "";
     const hours = params.get("hours") || (regEntry && regEntry.hours) || "";
@@ -123,7 +127,6 @@ window.GEMRIDGE_RESOLVER = (function () {
         faqs: regEntry && Array.isArray(regEntry.faqs) ? regEntry.faqs : null,
         heroImage: params.get("img") || (regEntry && regEntry.heroImage) || `/images/${tpl.id}.webp`,
         galleryImages: regEntry && Array.isArray(regEntry.galleryImages) ? regEntry.galleryImages : null,
-        hideBanner: params.get("clean") === "1" || params.get("banner") === "0",
       },
       registry,
     };

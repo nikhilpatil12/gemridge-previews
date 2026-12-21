@@ -1407,6 +1407,10 @@ button, input, select, textarea {
   color: #fff;
   padding: 0 0.72rem;
   font-size: 0.88rem;
+  text-overflow: ellipsis;
+}
+.showcase-builder select {
+  padding-right: 1.8rem;
 }
 .showcase-builder .btn {
   height: 44px;
@@ -1956,6 +1960,17 @@ button, input, select, textarea {
   .mobile-nav-btn {
     display: inline-flex;
   }
+}
+
+.preview-banner-text .bn-short { display: none; }
+
+@media (max-width: 600px) {
+  .preview-banner { position: static; }
+  .preview-banner-inner { padding: 0.4rem 0; gap: 0.4rem 0.6rem; }
+  .preview-banner-text { min-width: 0; font-size: 0.76rem; }
+  .preview-banner-text .bn-full { display: none; }
+  .preview-banner-text .bn-short { display: inline; }
+  .nav-actions > .btn.js-open-modal { display: none; }
 }
 
 @media (max-width: 600px) {

@@ -100,7 +100,7 @@ window.GEMRIDGE_RENDERER = (function () {
       <div class="civic-alert-bar" role="region" aria-label="Portal Notice">
         <div class="container civic-alert-inner">
           <div class="civic-alert-left">
-            <span class="civic-alert-badge">Public Notice</span>
+            <span class="civic-alert-badge">Design Concept</span>
             <span>${esc(alertText)}</span>
           </div>
           <a href="#services" style="font-weight:700;color:var(--accent);font-size:0.8rem;">Jump to directory ${icon("arrow-right", 13)}</a>
@@ -490,6 +490,8 @@ window.GEMRIDGE_RENDERER = (function () {
   }
 
   function renderProofSection(tpl, profile, reviews) {
+    // Template testimonials are placeholders; only reviews supplied in the lead profile are treated as real.
+    const isSample = !profile.reviews;
     const isCivic = tpl.proofMode === "civic_impact";
     const starsHtml = Array.from({ length: 5 }, () => icon("star", 15, "", "currentColor")).join("");
     return `
@@ -500,14 +502,15 @@ window.GEMRIDGE_RENDERER = (function () {
               <span class="section-kicker">${esc(tpl.proofKicker || (isCivic ? "Community Impact" : "Client Reputation"))}</span>
               <h2 class="section-title">${esc(tpl.proofTitle || (isCivic ? "Built for Community Clarity" : `Trusted Locally in ${profile.city || "Your Area"}`))}</h2>
             </div>
-            <p class="section-lead">${esc(valOrCall(tpl.proofSubtitle, profile) || `Verified feedback highlighting clarity, responsiveness, and care at ${profile.name}.`)}</p>
+            <p class="section-lead">${esc(valOrCall(tpl.proofSubtitle, profile) || `Sample testimonials illustrating how customer feedback would appear for ${profile.name}.`)}${isSample ? " Placeholder text, not real reviews." : ""}</p>
           </div>
           <div class="reviews-grid">
             ${reviews.map((rv) => `
               <article class="review-card">
                 ${isCivic
-                  ? `<span class="impact-badge-chip">${icon("check-circle-2", 13)} Stakeholder Feedback</span>`
+                  ? `<span class="impact-badge-chip">${icon("check-circle-2", 13)} ${isSample ? "Sample text · placeholder" : "Stakeholder Feedback"}</span>`
                   : `<div class="review-stars" aria-label="5 stars">${starsHtml}</div>`}
+                ${isSample && !isCivic ? `<span class="impact-badge-chip">Sample text · placeholder</span>` : ""}
                 <p class="review-quote">“${esc(rv.quote)}”</p>
                 <div class="review-author">${esc(rv.author)}</div>
               </article>
@@ -529,9 +532,9 @@ window.GEMRIDGE_RENDERER = (function () {
     const banner = document.getElementById("previewBanner");
     const bannerText = document.getElementById("previewBannerText");
     if (banner) {
-      banner.classList.toggle("hidden", Boolean(profile.hideBanner));
+      banner.classList.remove("hidden");
       if (bannerText) {
-        bannerText.innerHTML = `Concept preview prepared for <strong>${esc(profile.name)}</strong> (${esc(tpl.layoutLabel || tpl.shortLabel)}) by Gemridge`;
+        bannerText.innerHTML = `<span class="bn-full">Unofficial design concept for <strong>${esc(profile.name)}</strong> (${esc(tpl.layoutLabel || tpl.shortLabel)}) by Gemridge. Not affiliated with or endorsed by the business. Sample content only.</span><span class="bn-short">Unofficial concept · sample content only</span>`;
       }
     }
 
@@ -680,7 +683,7 @@ window.GEMRIDGE_RENDERER = (function () {
 
       <footer class="site-footer">
         <div class="container footer-inner">
-          <span>&copy; ${new Date().getFullYear()} ${esc(profile.name)}${profile.city ? ` · ${esc(profile.city)}` : ""}. All rights reserved.</span>
+          <span>Unofficial design concept for ${esc(profile.name)}${profile.city ? ` · ${esc(profile.city)}` : ""}. Not affiliated with or endorsed by the business. Sample content only.</span>
           <span>Concept website crafted by <a href="/?gallery=${profile.market === "ratnagiri" ? "ratnagiri" : "1"}" style="text-decoration:underline;font-weight:600;">Gemridge</a></span>
         </div>
       </footer>
@@ -693,7 +696,6 @@ window.GEMRIDGE_RENDERER = (function () {
 
     wireInteractiveFeatures(services);
     wireModal(tpl, profile, services, waUrl);
-    wireBannerDismiss();
   }
 
   function wireInteractiveFeatures(services) {
@@ -825,14 +827,6 @@ window.GEMRIDGE_RENDERER = (function () {
     }
   }
 
-  function wireBannerDismiss() {
-    const closeBtn = document.getElementById("previewBannerClose");
-    const banner = document.getElementById("previewBanner");
-    if (closeBtn && banner) {
-      closeBtn.onclick = () => banner.classList.add("hidden");
-    }
-  }
-
   function wireModal(tpl, profile, services, waUrl) {
     const backdrop = document.getElementById("actionModal");
     const closeBtn = document.getElementById("modalCloseBtn");
@@ -902,7 +896,7 @@ window.GEMRIDGE_RENDERER = (function () {
         form.classList.add("hidden");
         confirmBox.classList.remove("hidden");
         document.getElementById("confirmBody").textContent =
-          `On your live site, ${senderName}'s "${chosenSvc}" request routes straight to ${profile.name}'s inbox${waUrl ? " & WhatsApp" : ""}.`;
+          `Demo only: nothing was sent. On a launched site, a request like "${chosenSvc}" would be delivered to the business${waUrl ? " by email and WhatsApp" : ""}.`;
         const actions = document.getElementById("confirmActions");
         actions.innerHTML = `
           ${waUrl ? `<a class="btn btn-primary" href="${esc(waUrl)}" target="_blank" rel="noopener">${icon("message-circle", 17)} Open WhatsApp</a>` : ""}
@@ -923,23 +917,9 @@ window.GEMRIDGE_RENDERER = (function () {
     if (banner) banner.classList.add("hidden");
 
     const templates = window.GEMRIDGE_CATALOG.listTemplates();
-    const samples = isRtg
-      ? [
-          { slug: "diwakars_dental_care" },
-          { slug: "hotel_giriratna_railotel" },
-          { slug: "jagrut_tyres" },
-          { slug: "gajanan_builders_and_developers" },
-          { slug: "tranquillity_beach_resort" },
-        ]
-      : [
-          { slug: "serc_manitoba" },
-          { slug: "yakima_valley_libraries_yvl" },
-          { slug: "city_of_montebello" },
-          { slug: "tha_barber_shop" },
-          { slug: "bella_plumbing" },
-        ];
-
-    const defaultSlug = isRtg ? "hotel_giriratna_railotel" : "serc_manitoba";
+    // Slug launcher is internal-only: reachable via ?gallery=1&launcher=1, not linked from the public gallery.
+    const showLauncher = new URLSearchParams(window.location.search).get("launcher") === "1";
+    const defaultSlug = isRtg ? "sample_hospitality_venue" : "sample_nonprofit_org";
     const defaultCityPlaceholder = isRtg ? "Ratnagiri" : "Winnipeg or Austin";
 
     const root = document.getElementById("appRoot");
@@ -947,12 +927,12 @@ window.GEMRIDGE_RENDERER = (function () {
       <section class="showcase-hero">
         <div class="container">
           <span class="preview-pill" style="display:inline-block;margin-bottom:0.8rem;">
-            ${isRtg ? "Gemridge Preview Engine · Ratnagiri (₹ + WhatsApp)" : "Gemridge Multi-Layout Preview Engine"}
+            ${isRtg ? "Gemridge Preview Engine · Ratnagiri (₹ + WhatsApp)" : "Gemridge Sample Previews"}
           </span>
-          <h1 class="hero-title" style="max-width:22ch;">Personalized Preview Websites Across 3 Layout Architectures</h1>
-          <p class="hero-sub">Open any link with <code>?c=business_slug</code> to display that organization's matched industry template, color theme, and interactive UI components.</p>
+          <h1 class="hero-title" style="max-width:22ch;">Sample Website Designs Across 3 Layout Styles</h1>
+          <p class="hero-sub">Browse fictional sample businesses to see how an industry-matched template, color theme, and interactive components come together. All names and content are made up for illustration.</p>
 
-          <form id="showcaseBuilder" class="showcase-builder">
+          ${showLauncher ? `<form id="showcaseBuilder" class="showcase-builder">
             <input id="sbMarket" type="hidden" value="${isRtg ? "ratnagiri" : "us_ca"}" />
             <div>
               <label for="sbSlug">Business Slug / Name</label>
@@ -961,7 +941,7 @@ window.GEMRIDGE_RENDERER = (function () {
             <div>
               <label for="sbTpl">Industry Template</label>
               <select id="sbTpl">
-                ${templates.map((t) => `<option value="${esc(t.id)}">${esc(t.label)}</option>`).join("")}
+                ${templates.map((t) => `<option value="${esc(t.id)}"${defaultSlug === `sample_${t.id}` ? " selected" : ""}>${esc(t.label)}</option>`).join("")}
               </select>
             </div>
             <div>
@@ -969,16 +949,8 @@ window.GEMRIDGE_RENDERER = (function () {
               <input id="sbCity" type="text" placeholder="${defaultCityPlaceholder}" />
             </div>
             <button type="submit" class="btn btn-primary">${icon("external-link", 16)} Launch Preview</button>
-          </form>
+          </form>` : ""}
 
-          <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-            <span style="font-size:0.8rem;color:#94a3b8;">Quick test links:</span>
-            ${samples.map((s) => `
-              <a href="/?c=${esc(s.slug)}" style="font-size:0.78rem;padding:0.25rem 0.65rem;border-radius:999px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);">
-                ?c=${esc(s.slug)}
-              </a>
-            `).join("")}
-          </div>
         </div>
       </section>
 
@@ -989,13 +961,13 @@ window.GEMRIDGE_RENDERER = (function () {
               <span class="section-kicker">${templates.length} Industry Templates</span>
               <h2 class="section-title">Choose a Template to Preview</h2>
             </div>
-            <p class="section-lead">Each template pairs an industry-matched layout archetype (Civic Portal, Editorial Craft, or Trust Conversion) with bespoke imagery, Lucide icons, and WCAG AA accessibility.</p>
+            <p class="section-lead">Each template pairs an industry-matched layout archetype (Civic Portal, Editorial Craft, or Trust Conversion) with bespoke imagery, Lucide icons, and an accessibility-minded design approach.</p>
           </div>
           <div class="showcase-grid">
             ${templates.map((t) => {
               const previewUrl = isRtg
                 ? `/?c=ratnagiri_${t.id}&t=${t.id}&market=ratnagiri&city=Ratnagiri&state=MH`
-                : `/?c=${t.id === "barber_salon" ? "tha_barber_shop" : `sample_${t.id}`}&t=${t.id}`;
+                : `/?c=sample_${t.id}&t=${t.id}`;
               const btnLabel = isRtg ? "Ratnagiri Preview (₹)" : "Live Preview";
               const archetypeMap = {
                 civic_portal: "Civic Portal",
@@ -1037,6 +1009,12 @@ window.GEMRIDGE_RENDERER = (function () {
 
     const builder = document.getElementById("showcaseBuilder");
     if (builder) {
+      // Keep the template select in step with sample_<template> slugs.
+      document.getElementById("sbSlug").addEventListener("input", (e) => {
+        const m = String(e.target.value).trim().match(/^sample_(.+)$/);
+        const sel = document.getElementById("sbTpl");
+        if (m && Array.from(sel.options).some((o) => o.value === m[1])) sel.value = m[1];
+      });
       builder.onsubmit = (e) => {
         e.preventDefault();
         const raw = document.getElementById("sbSlug").value.trim() || defaultSlug;
