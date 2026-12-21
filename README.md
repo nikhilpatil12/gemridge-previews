@@ -12,6 +12,8 @@ Open any URL with `?c=<business_slug>` (for example `/?c=tha_barber_shop`) to re
 
 ## Included Industry Templates (`js/catalog.js`)
 
+The gallery currently shows 12 templates; the nine below are the originals, and the rest (civic, library, nonprofit, etc.) live in `js/catalog.js`. Copy in templates must stay neutral: no invented ratings, guarantees, response times, or hours.
+
 - `barber_salon` — Barbershops, Hair & Nail Salons, Grooming
 - `home_trades` — Plumbing, Roofing, HVAC, Electrical, Remodeling, Hardware, Solar
 - `auto_service` — Auto Repair, Detailing, Towing, Tyre Showrooms

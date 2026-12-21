@@ -251,7 +251,7 @@ window.GEMRIDGE_RENDERER = (function () {
                   <div class="hero-spotlight-row">
                     <span class="hs-icon">${icon("clock", 15)}</span>
                     <strong>Hours</strong>
-                    <span class="hs-val">${esc(profile.hours || "Open Daily · Direct Booking")}</span>
+                    <span class="hs-val">${esc(profile.hours || "Hours shown here")}</span>
                   </div>
                   <div class="hero-spotlight-row">
                     <span class="hs-icon">${icon("phone", 15)}</span>
@@ -664,7 +664,7 @@ window.GEMRIDGE_RENDERER = (function () {
                     </div>` : ""}
                   <div class="contact-chip">
                     <span class="contact-chip-label">${icon("clock", 13)} Hours</span>
-                    <strong>${esc(profile.hours || "Mon–Fri · Open Business Hours")}</strong>
+                    <strong>${esc(profile.hours || "Business hours shown here")}</strong>
                   </div>
                 </div>
               </div>
@@ -677,6 +677,21 @@ window.GEMRIDGE_RENDERER = (function () {
                   : `<a class="btn btn-outline btn-block" href="${esc(cleanTelHref(profile.phone))}">${icon("phone", 16)} Call ${esc(profile.phone)}</a>`}
               </div>
             </div>
+          </div>
+        </section>
+        <section id="pitch" class="section">
+          <div class="container pitch-card">
+            <div>
+              <span class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>About This Concept</span>
+              <h2 class="section-title">Want a site like this for ${esc(profile.name)}?</h2>
+              <p class="section-lead">This page is a design concept built by Gemridge. A real site would use your own photos, services, hours and reviews.</p>
+              <ul class="pitch-list">
+                <li>${icon("check", 16)} Your real content, photos and branding</li>
+                <li>${icon("check", 16)} Works on phones, with call and booking buttons</li>
+                <li>${icon("check", 16)} Reach out and we will walk through next steps and pricing</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary" href="https://trygemridge.com" rel="noopener">Talk to Gemridge</a>
           </div>
         </section>
       </main>

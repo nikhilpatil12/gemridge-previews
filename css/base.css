@@ -2031,3 +2031,9 @@ button, input, select, textarea {
     padding: 1.35rem;
   }
 }
+
+/* Pitch section */
+.pitch-card{display:flex;gap:2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:2rem;border:1px solid var(--border,rgba(128,128,128,.25));border-radius:18px}
+.pitch-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.pitch-list li{display:flex;gap:.5rem;align-items:center}
+@media (max-width:640px){.pitch-card{padding:1.25rem}.pitch-card .btn{width:100%}}
