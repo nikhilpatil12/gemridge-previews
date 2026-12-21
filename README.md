@@ -41,7 +41,6 @@ Open any URL with `?c=<business_slug>` (for example `/?c=tha_barber_shop`) to re
 | `city` / `state` | Override location | `&city=Ratnagiri&state=MH` |
 | `market` | `us_ca` ($) or `ratnagiri` (₹ + WhatsApp) | `&market=ratnagiri` |
 | `phone` | Override phone / WhatsApp number | `&phone=+919800000000` |
-| `clean=1` | Hide the top Concept Preview bar | `&clean=1` |
 
 ## Deploying on Vercel
 

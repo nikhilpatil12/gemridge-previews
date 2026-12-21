@@ -1407,6 +1407,10 @@ button, input, select, textarea {
   color: #fff;
   padding: 0 0.72rem;
   font-size: 0.88rem;
+  text-overflow: ellipsis;
+}
+.showcase-builder select {
+  padding-right: 1.8rem;
 }
 .showcase-builder .btn {
   height: 44px;
