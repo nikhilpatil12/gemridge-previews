@@ -125,7 +125,6 @@ window.GEMRIDGE_RESOLVER = (function () {
         faqs: regEntry && Array.isArray(regEntry.faqs) ? regEntry.faqs : null,
         heroImage: params.get("img") || (regEntry && regEntry.heroImage) || `/images/${tpl.id}.webp`,
         galleryImages: regEntry && Array.isArray(regEntry.galleryImages) ? regEntry.galleryImages : null,
-        hideBanner: false,
       },
       registry,
     };

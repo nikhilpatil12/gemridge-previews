@@ -507,10 +507,10 @@ window.GEMRIDGE_RENDERER = (function () {
           <div class="reviews-grid">
             ${reviews.map((rv) => `
               <article class="review-card">
-                ${isSample ? `<span class="impact-badge-chip">Sample text · placeholder</span>` : ""}
                 ${isCivic
-                  ? `<span class="impact-badge-chip">${icon("check-circle-2", 13)} Sample Feedback</span>`
+                  ? `<span class="impact-badge-chip">${icon("check-circle-2", 13)} ${isSample ? "Sample text · placeholder" : "Stakeholder Feedback"}</span>`
                   : `<div class="review-stars" aria-label="5 stars">${starsHtml}</div>`}
+                ${isSample && !isCivic ? `<span class="impact-badge-chip">Sample text · placeholder</span>` : ""}
                 <p class="review-quote">“${esc(rv.quote)}”</p>
                 <div class="review-author">${esc(rv.author)}</div>
               </article>
@@ -696,7 +696,6 @@ window.GEMRIDGE_RENDERER = (function () {
 
     wireInteractiveFeatures(services);
     wireModal(tpl, profile, services, waUrl);
-    wireBannerDismiss();
   }
 
   function wireInteractiveFeatures(services) {
@@ -828,12 +827,6 @@ window.GEMRIDGE_RENDERER = (function () {
     }
   }
 
-  function wireBannerDismiss() {
-    // The concept banner is intentionally not dismissible: previews must always read as concepts.
-    const closeBtn = document.getElementById("previewBannerClose");
-    if (closeBtn) closeBtn.remove();
-  }
-
   function wireModal(tpl, profile, services, waUrl) {
     const backdrop = document.getElementById("actionModal");
     const closeBtn = document.getElementById("modalCloseBtn");
@@ -926,10 +919,10 @@ window.GEMRIDGE_RENDERER = (function () {
     const templates = window.GEMRIDGE_CATALOG.listTemplates();
     const samples = isRtg
       ? [
-          { slug: "sample_medical_clinic", q: "&t=medical_clinic" },
-          { slug: "sample_hospitality_venue", q: "&t=hospitality_venue" },
-          { slug: "sample_auto_service", q: "&t=auto_service" },
-          { slug: "sample_showroom_realty", q: "&t=showroom_realty" },
+          { slug: "sample_medical_clinic", q: "&t=medical_clinic&market=ratnagiri&city=Ratnagiri&state=MH" },
+          { slug: "sample_hospitality_venue", q: "&t=hospitality_venue&market=ratnagiri&city=Ratnagiri&state=MH" },
+          { slug: "sample_auto_service", q: "&t=auto_service&market=ratnagiri&city=Ratnagiri&state=MH" },
+          { slug: "sample_showroom_realty", q: "&t=showroom_realty&market=ratnagiri&city=Ratnagiri&state=MH" },
         ]
       : [
           { slug: "sample_nonprofit_org", q: "&t=nonprofit_org" },

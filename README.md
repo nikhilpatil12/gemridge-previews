@@ -8,7 +8,7 @@ Open any URL with `?c=<business_slug>` (for example `/?c=tha_barber_shop`) to re
 
 1. **`data/leads.json` lookup**: Matches `?c=slug` (normalized lowercase with underscores) to load exact business name, city/locality, phone, market, and custom copy.
 2. **Instant zero-redeploy fallback**: Even if a slug is not yet in `data/leads.json`, passing `?c=acme_plumbing&t=home_trades&city=Austin` (or just `?c=tha_barber_shop`) automatically formats the business title and picks the matching industry template by keyword.
-3. **Showcase Gallery**: Visiting `/` without `?c=` (or with `/?gallery=1`) displays all 9 industry templates plus a live preview URL builder.
+3. **Showcase Gallery**: Visiting `/` without `?c=` (or with `/?gallery=1`) displays the industry templates as fictional sample previews. The slug/URL builder is internal-only: add `launcher=1` (e.g. `/?gallery=1&launcher=1`). Previews are noindexed and the concept banner cannot be dismissed.
 
 ## Included Industry Templates (`js/catalog.js`)
 
